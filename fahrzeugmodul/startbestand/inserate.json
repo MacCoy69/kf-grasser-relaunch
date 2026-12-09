@@ -1,0 +1,1398 @@
+{
+ "_hinweis": "Startbestand von home.mobile.de/KFZTECHNIKGRASSER, Stand 09.12.2026. Wird durch den Abgleich über die Search-API ersetzt.",
+ "ads": [
+  {
+   "mobileAdId": "60439276104032",
+   "make": {
+    "key": "PORSCHE",
+    "localized": "Porsche"
+   },
+   "model": "996",
+   "modelDescription": "911 Carrera 2 Coupe BRD-TOP-KLAPPE",
+   "condition": "USED",
+   "category": "Sportwagen/Coupé",
+   "firstRegistration": "200202",
+   "mileage": 72232,
+   "power": 235,
+   "cubicCapacity": 3596,
+   "fuel": "PETROL",
+   "gearbox": "MANUAL_GEAR",
+   "exteriorColor": "Silber",
+   "doors": "2/3",
+   "numSeats": 4,
+   "emissionClass": "Euro 3",
+   "price": {
+    "consumerPriceGross": 46990,
+    "currency": "EUR"
+   },
+   "features": [
+    "Klappe",
+    "M030",
+    "Schalter",
+    "HU bis 05/2028"
+   ],
+   "modificationDate": "2026-12-08T15:00:21",
+   "images": [
+    {
+     "hash": "1af88e11-a0b0-4566-9d09-e6cb30f0aa94",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/1a/1af88e11-a0b0-4566-9d09-e6cb30f0aa94?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b42aea17-f226-43b3-a2a0-3cb7277dc930",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b4/b42aea17-f226-43b3-a2a0-3cb7277dc930?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "58980d86-814d-4ca9-8724-ec02496e7ccd",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/58/58980d86-814d-4ca9-8724-ec02496e7ccd?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "24a348c8-b4cd-43ca-be5f-64bbceaf509a",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/24/24a348c8-b4cd-43ca-be5f-64bbceaf509a?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f42acc3d-99fe-459a-a745-833792a73029",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f4/f42acc3d-99fe-459a-a745-833792a73029?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "6dd4a591-4706-404c-a745-dabd791c7184",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/6d/6dd4a591-4706-404c-a745-dabd791c7184?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "29cf47bc-f07d-4a48-b128-9999f00f2480",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/29/29cf47bc-f07d-4a48-b128-9999f00f2480?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "96ee0da2-3f8e-4135-8d44-9835a2a90501",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/96/96ee0da2-3f8e-4135-8d44-9835a2a90501?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "83afe316-1ad4-4608-8584-d902701371b7",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/83/83afe316-1ad4-4608-8584-d902701371b7?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d921f4ae-c5b0-497d-9fd6-c09a80ff3517",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d9/d921f4ae-c5b0-497d-9fd6-c09a80ff3517?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "775774cb-53a5-449f-a927-18d39b6e53e3",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/77/775774cb-53a5-449f-a927-18d39b6e53e3?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d9ea6687-39bd-48c4-98af-51cb479dcbe2",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d9/d9ea6687-39bd-48c4-98af-51cb479dcbe2?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "fce339a5-fb08-402a-8588-6c68dc4124d5",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/fc/fce339a5-fb08-402a-8588-6c68dc4124d5?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "fa095da6-3a9e-43fd-b548-36d37fcc2a6c",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/fa/fa095da6-3a9e-43fd-b548-36d37fcc2a6c?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "9149cf60-6d54-4450-bf6a-7d54f60c9e68",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/91/9149cf60-6d54-4450-bf6a-7d54f60c9e68?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "090b4cf1-19aa-42b2-8a05-d7d926eb4728",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/09/090b4cf1-19aa-42b2-8a05-d7d926eb4728?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ffeca710-1abe-4748-a34f-051e6c804d71",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ff/ffeca710-1abe-4748-a34f-051e6c804d71?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "9bb94aa1-36e5-4771-bd3c-9dfe2178de1d",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/9b/9bb94aa1-36e5-4771-bd3c-9dfe2178de1d?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "768d5566-13d5-4f5b-aab8-bee306429c69",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/76/768d5566-13d5-4f5b-aab8-bee306429c69?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "7d8dbb9b-3413-4cf0-a392-56a02f421564",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/7d/7d8dbb9b-3413-4cf0-a392-56a02f421564?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ae61f515-1774-48ff-a87a-023afb29c8b8",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ae/ae61f515-1774-48ff-a87a-023afb29c8b8?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "24e2cc7b-91ac-489b-8ff8-4fb2e8292ef4",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/24/24e2cc7b-91ac-489b-8ff8-4fb2e8292ef4?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f0f275c9-b0e0-480a-a16b-41a8a16f90e9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f0/f0f275c9-b0e0-480a-a16b-41a8a16f90e9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "685115d5-54fe-4399-9fb0-2f31d82dcc3a",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/68/685115d5-54fe-4399-9fb0-2f31d82dcc3a?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d28808c4-165e-49df-ae21-9f96f4b70c3c",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d2/d28808c4-165e-49df-ae21-9f96f4b70c3c?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "4161f305-811b-42b9-9ebd-ac9ecab6c5e9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/41/4161f305-811b-42b9-9ebd-ac9ecab6c5e9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "570ac165-209a-40a7-b677-87b631dd5edf",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/57/570ac165-209a-40a7-b677-87b631dd5edf?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "7ed36c15-42e4-490f-916a-cbf3414e0913",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/7e/7ed36c15-42e4-490f-916a-cbf3414e0913?rule=mo-1600.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "mobileAdId": "54945721238048",
+   "make": {
+    "key": "ALFA ROMEO",
+    "localized": "Alfa Romeo"
+   },
+   "model": "Spider",
+   "modelDescription": "BRD-Guter Zustand-TÜV NEU",
+   "condition": "USED",
+   "category": "Cabrio/Roadster",
+   "firstRegistration": "198805",
+   "mileage": 72500,
+   "power": 93,
+   "cubicCapacity": 1948,
+   "fuel": "PETROL",
+   "gearbox": "MANUAL_GEAR",
+   "price": {
+    "consumerPriceGross": 13900,
+    "currency": "EUR"
+   },
+   "features": [
+    "HU bis 06/2028"
+   ],
+   "modificationDate": "2026-12-08T17:59:16",
+   "images": [
+    {
+     "hash": "efb6e863-f427-4536-8d58-22e27feb5a62",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ef/efb6e863-f427-4536-8d58-22e27feb5a62?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "83fa4f68-ed80-427d-b71f-86a206e79445",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/83/83fa4f68-ed80-427d-b71f-86a206e79445?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "2e2e1365-9037-471e-8650-bf89e611dd8c",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/2e/2e2e1365-9037-471e-8650-bf89e611dd8c?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "2e58a9bb-1fba-4ba6-8b77-e20d06c918ad",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/2e/2e58a9bb-1fba-4ba6-8b77-e20d06c918ad?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "5a97c010-0a39-41df-8ba3-9515a61c7e27",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/5a/5a97c010-0a39-41df-8ba3-9515a61c7e27?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "05faf504-0cf0-4426-9924-049b3af46b55",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/05/05faf504-0cf0-4426-9924-049b3af46b55?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "bac65293-4ede-4bc8-81ca-2705152614da",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ba/bac65293-4ede-4bc8-81ca-2705152614da?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "fd66fbbb-57f2-42a0-a6eb-a143ea74e1af",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/fd/fd66fbbb-57f2-42a0-a6eb-a143ea74e1af?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b9e72a60-3d48-4872-84ba-048771ecb770",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b9/b9e72a60-3d48-4872-84ba-048771ecb770?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "e9cec941-c082-4e56-bc3d-270747ef4f5b",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/e9/e9cec941-c082-4e56-bc3d-270747ef4f5b?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "8c3bcaab-c17f-490e-b1f6-f69e5a05450d",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/8c/8c3bcaab-c17f-490e-b1f6-f69e5a05450d?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "a23f3388-e674-4fb5-9cc2-240fba9667b9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/a2/a23f3388-e674-4fb5-9cc2-240fba9667b9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "1d1c0b90-d2fe-4d3e-a4cd-4baeadff56b6",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/1d/1d1c0b90-d2fe-4d3e-a4cd-4baeadff56b6?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "80b10e01-e1b5-4c99-8661-43270a3ac9f4",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/80/80b10e01-e1b5-4c99-8661-43270a3ac9f4?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "9c23db5f-2fc1-49ad-bcf4-11f5f97ec31e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/9c/9c23db5f-2fc1-49ad-bcf4-11f5f97ec31e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "1cb7d71e-145c-454d-b734-e9a6ac4662a9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/1c/1cb7d71e-145c-454d-b734-e9a6ac4662a9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "a396f374-6a47-4f32-bb6d-09e2582e332a",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/a3/a396f374-6a47-4f32-bb6d-09e2582e332a?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "c528c71b-db66-4eca-9fa7-2effe7176827",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/c5/c528c71b-db66-4eca-9fa7-2effe7176827?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b8c41417-5130-45a6-8001-9186fb625487",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b8/b8c41417-5130-45a6-8001-9186fb625487?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ac7b05ae-a26d-4384-9265-9f0521bed35c",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ac/ac7b05ae-a26d-4384-9265-9f0521bed35c?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "c4cb66a2-be41-417f-94f3-449bccd416bf",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/c4/c4cb66a2-be41-417f-94f3-449bccd416bf?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "23f228f8-6470-4391-9efe-1bad1fccab42",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/23/23f228f8-6470-4391-9efe-1bad1fccab42?rule=mo-1600.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "mobileAdId": "54939862091168",
+   "make": {
+    "key": "PORSCHE",
+    "localized": "Porsche"
+   },
+   "model": "997",
+   "modelDescription": "911 Carrera 4S BRD-SCHECKHEFT-UNFALLFREI",
+   "condition": "USED",
+   "category": "Sportwagen/Coupé",
+   "firstRegistration": "200912",
+   "mileage": 70950,
+   "power": 283,
+   "cubicCapacity": 3800,
+   "fuel": "PETROL",
+   "gearbox": "MANUAL_GEAR",
+   "exteriorColor": "Weiß",
+   "doors": "2/3",
+   "numSeats": 4,
+   "price": {
+    "consumerPriceGross": 79990,
+    "currency": "EUR"
+   },
+   "features": [
+    "Schalter",
+    "Klappe",
+    "BRD",
+    "HU neu"
+   ],
+   "modificationDate": "2026-12-08T17:59:11",
+   "images": [
+    {
+     "hash": "9db5c0bc-2f1f-4813-992c-e5bb80c03bec",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/9d/9db5c0bc-2f1f-4813-992c-e5bb80c03bec?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "31a0240d-6a8b-48b0-9a01-dd78b249375f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/31/31a0240d-6a8b-48b0-9a01-dd78b249375f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "db171681-3d1d-4506-8af8-d120457a38d7",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/db/db171681-3d1d-4506-8af8-d120457a38d7?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "4262d388-e35b-4135-8999-cfd36a712e3a",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/42/4262d388-e35b-4135-8999-cfd36a712e3a?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b49918b7-20b9-4db7-bf09-5a9ef87659b2",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b4/b49918b7-20b9-4db7-bf09-5a9ef87659b2?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "abe5fd11-a72c-4027-b306-81e3d3f70da9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ab/abe5fd11-a72c-4027-b306-81e3d3f70da9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "1fd943b3-5a4d-4434-a1fb-d0fcf56d2f40",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/1f/1fd943b3-5a4d-4434-a1fb-d0fcf56d2f40?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "53ad43bc-9e64-442d-af3a-09d2c1123f07",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/53/53ad43bc-9e64-442d-af3a-09d2c1123f07?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "663846fa-ae03-415f-9064-d5376ff46781",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/66/663846fa-ae03-415f-9064-d5376ff46781?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ff533d06-1f2c-4524-85a6-5275e7f0e9d9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ff/ff533d06-1f2c-4524-85a6-5275e7f0e9d9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "e9b93cd3-fc99-4c83-abe3-0b3c5e573ba5",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/e9/e9b93cd3-fc99-4c83-abe3-0b3c5e573ba5?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ca057735-8896-46b8-8ceb-d57a7e18607f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ca/ca057735-8896-46b8-8ceb-d57a7e18607f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "98e64039-d680-4fc7-bccb-581eb8972515",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/98/98e64039-d680-4fc7-bccb-581eb8972515?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d5aa8889-1f39-416b-ad52-5d78a95f24fb",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d5/d5aa8889-1f39-416b-ad52-5d78a95f24fb?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "6d8a3dd3-cafa-4d60-9dc3-ad4481e6517c",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/6d/6d8a3dd3-cafa-4d60-9dc3-ad4481e6517c?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "19d87e1b-0e28-4ed4-9fcc-ac67a92964b3",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/19/19d87e1b-0e28-4ed4-9fcc-ac67a92964b3?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ac0194d3-8b2d-4162-842d-a5e455d9f9ae",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ac/ac0194d3-8b2d-4162-842d-a5e455d9f9ae?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "1f028fbe-ff83-4e7f-85c7-166168d79bc9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/1f/1f028fbe-ff83-4e7f-85c7-166168d79bc9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f4ac0ab0-adb9-4f63-8e35-d65a0f6a737f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f4/f4ac0ab0-adb9-4f63-8e35-d65a0f6a737f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "3ca7d0fd-e503-462f-9836-e81984ed636e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/3c/3ca7d0fd-e503-462f-9836-e81984ed636e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "0aa50487-e0eb-4944-b598-1c703e1e4274",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/0a/0aa50487-e0eb-4944-b598-1c703e1e4274?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "6219e29d-df79-4176-97ff-dfd7227480f6",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/62/6219e29d-df79-4176-97ff-dfd7227480f6?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "265a4710-3f88-43f0-aa1f-6cec782b4fce",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/26/265a4710-3f88-43f0-aa1f-6cec782b4fce?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b133f16b-b96f-4a54-8ef4-db3c6439089c",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b1/b133f16b-b96f-4a54-8ef4-db3c6439089c?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d5d9bb74-b26e-4439-af5d-cc618e2a2dcb",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d5/d5d9bb74-b26e-4439-af5d-cc618e2a2dcb?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "4546d70a-8cd7-46f2-a4d1-d3c50ee559c5",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/45/4546d70a-8cd7-46f2-a4d1-d3c50ee559c5?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "bfb51f37-e939-4cc7-9cba-45dafa860472",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/bf/bfb51f37-e939-4cc7-9cba-45dafa860472?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "c009a6e9-3b00-48ca-b69f-26a22dbd04e9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/c0/c009a6e9-3b00-48ca-b69f-26a22dbd04e9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "39bb7799-2ef1-4616-be8c-e7f83f61ec4f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/39/39bb7799-2ef1-4616-be8c-e7f83f61ec4f?rule=mo-1600.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "mobileAdId": "41298567907456",
+   "make": {
+    "key": "PORSCHE",
+    "localized": "Porsche"
+   },
+   "model": "991",
+   "modelDescription": "911 Carrera S Cabriolet DE-TOP-NEUWERTIG",
+   "condition": "USED",
+   "category": "Cabrio/Roadster",
+   "firstRegistration": "201210",
+   "mileage": 62500,
+   "power": 294,
+   "cubicCapacity": 3800,
+   "fuel": "PETROL",
+   "gearbox": "AUTOMATIC_GEAR",
+   "exteriorColor": "Rot",
+   "doors": "2/3",
+   "numSeats": 4,
+   "price": {
+    "consumerPriceGross": 96490,
+    "currency": "EUR"
+   },
+   "features": [
+    "Approved 04/2027",
+    "HU bis 12/2027"
+   ],
+   "modificationDate": "2026-12-08T20:12:27",
+   "images": [
+    {
+     "hash": "369ac52c-c538-48f7-8382-608179c3cdc0",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/36/369ac52c-c538-48f7-8382-608179c3cdc0?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "dfe908ce-a7e8-4a82-8ace-3fae6225731a",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/df/dfe908ce-a7e8-4a82-8ace-3fae6225731a?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "5ce368f0-c430-464f-b62e-dc0f777c0408",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/5c/5ce368f0-c430-464f-b62e-dc0f777c0408?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "a8aa8373-422d-412c-b403-111000471f4b",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/a8/a8aa8373-422d-412c-b403-111000471f4b?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "5f2a5cd2-02ee-49cc-8311-e74e8642aced",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/5f/5f2a5cd2-02ee-49cc-8311-e74e8642aced?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "422dad96-0621-45f5-932a-f3d884c2627e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/42/422dad96-0621-45f5-932a-f3d884c2627e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "e4b93748-902b-47f0-a897-b314d67111d8",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/e4/e4b93748-902b-47f0-a897-b314d67111d8?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "2ce07593-2d4b-46cc-b54c-2a0d0be43708",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/2c/2ce07593-2d4b-46cc-b54c-2a0d0be43708?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "55639a79-55ac-447b-af50-8d82fa102e86",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/55/55639a79-55ac-447b-af50-8d82fa102e86?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "2cbfc4e7-f021-40aa-bccf-d3bd88baab25",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/2c/2cbfc4e7-f021-40aa-bccf-d3bd88baab25?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "47648399-3881-48ed-8e27-bcb25bf20e4f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/47/47648399-3881-48ed-8e27-bcb25bf20e4f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "6f2395cb-8d9e-48cf-b18e-6c440b5550af",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/6f/6f2395cb-8d9e-48cf-b18e-6c440b5550af?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "da634d7f-4a25-427c-b108-283e100a56df",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/da/da634d7f-4a25-427c-b108-283e100a56df?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f49d7a1b-0e1c-4504-ae61-069f4d66e040",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f4/f49d7a1b-0e1c-4504-ae61-069f4d66e040?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "0f7fa704-72c1-4423-9c58-e877eb4766da",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/0f/0f7fa704-72c1-4423-9c58-e877eb4766da?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "5c36964d-0955-4cf1-9da4-46c765c8c380",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/5c/5c36964d-0955-4cf1-9da4-46c765c8c380?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "7b62b0a0-297b-4678-ac95-dcda5196acc7",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/7b/7b62b0a0-297b-4678-ac95-dcda5196acc7?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "c2507042-ea5f-40d2-ad27-063f4ef5e38b",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/c2/c2507042-ea5f-40d2-ad27-063f4ef5e38b?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "8f828905-1fcb-499a-81fa-5448b0b388d5",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/8f/8f828905-1fcb-499a-81fa-5448b0b388d5?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "9850207f-2f6d-4943-824d-ae1fc4029c44",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/98/9850207f-2f6d-4943-824d-ae1fc4029c44?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "77561ea8-c7df-4d36-96a1-567e2648e97b",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/77/77561ea8-c7df-4d36-96a1-567e2648e97b?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d468a785-1933-4e25-b233-ba2faf85f68e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d4/d468a785-1933-4e25-b233-ba2faf85f68e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "4b3a8937-5a37-4d90-a70d-856a02d9d084",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/4b/4b3a8937-5a37-4d90-a70d-856a02d9d084?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "da3cddbe-5a9e-4969-98f9-1cf13cb62374",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/da/da3cddbe-5a9e-4969-98f9-1cf13cb62374?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "80b06458-5a93-4da6-ae45-e29a94b0f543",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/80/80b06458-5a93-4da6-ae45-e29a94b0f543?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ce18cbcd-6955-4fcd-a154-fcf8090920c9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ce/ce18cbcd-6955-4fcd-a154-fcf8090920c9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "7ed36c15-42e4-490f-916a-cbf3414e0913",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/7e/7ed36c15-42e4-490f-916a-cbf3414e0913?rule=mo-1600.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "mobileAdId": "58281077889856",
+   "make": {
+    "key": "PORSCHE",
+    "localized": "Porsche"
+   },
+   "model": "991",
+   "modelDescription": "911 991 Carrera S BRD-APPROVED-UNFALLFREI",
+   "condition": "USED",
+   "category": "Sportwagen/Coupé",
+   "firstRegistration": "201606",
+   "mileage": 53500,
+   "power": 309,
+   "cubicCapacity": 2981,
+   "fuel": "PETROL",
+   "gearbox": "AUTOMATIC_GEAR",
+   "exteriorColor": "Schwarz",
+   "doors": "2/3",
+   "numSeats": 4,
+   "emissionClass": "Euro 6",
+   "price": {
+    "consumerPriceGross": 104990,
+    "currency": "EUR"
+   },
+   "features": [
+    "VOR OPF",
+    "PDLS+",
+    "HU bis 08/2028"
+   ],
+   "modificationDate": "2026-12-08T16:37:04",
+   "images": [
+    {
+     "hash": "8cfec75b-9673-4323-b30e-6be1b76b1cd0",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/8c/8cfec75b-9673-4323-b30e-6be1b76b1cd0?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "a68ab5ad-1152-431c-8777-9ac6bd47c2d7",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/a6/a68ab5ad-1152-431c-8777-9ac6bd47c2d7?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "dbb7ee68-b3c7-4616-8608-b43002f0b7c3",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/db/dbb7ee68-b3c7-4616-8608-b43002f0b7c3?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "9c3c5be4-ca3b-4529-b498-cdeeba84a221",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/9c/9c3c5be4-ca3b-4529-b498-cdeeba84a221?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "3ebd1da0-33b2-42ae-bf6a-d1faab566abb",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/3e/3ebd1da0-33b2-42ae-bf6a-d1faab566abb?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d5523bc5-1913-4ed9-b7f5-16f489b0efac",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d5/d5523bc5-1913-4ed9-b7f5-16f489b0efac?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b6cc7241-d171-4605-8617-743cb97fd7b4",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b6/b6cc7241-d171-4605-8617-743cb97fd7b4?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "22cd977b-7705-4452-a010-a9a42d88d93c",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/22/22cd977b-7705-4452-a010-a9a42d88d93c?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "0925a51d-52d6-46a1-9621-cae6267a57a0",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/09/0925a51d-52d6-46a1-9621-cae6267a57a0?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "39924f3e-95da-4949-a494-cd5928516a32",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/39/39924f3e-95da-4949-a494-cd5928516a32?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d51aee94-e94e-460a-a0cc-352f334640d3",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d5/d51aee94-e94e-460a-a0cc-352f334640d3?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b14676fb-5732-4c4a-b3ac-9025b517a6f7",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b1/b14676fb-5732-4c4a-b3ac-9025b517a6f7?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "e1a30f7c-b45d-4e45-8e29-e31e16e5595a",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/e1/e1a30f7c-b45d-4e45-8e29-e31e16e5595a?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "1453227c-8108-4642-b9b5-62c70d9ef8dc",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/14/1453227c-8108-4642-b9b5-62c70d9ef8dc?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "5c2a7781-8fcf-4421-90b0-9fd052aff286",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/5c/5c2a7781-8fcf-4421-90b0-9fd052aff286?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d235126a-e01b-46fa-bef9-e4caa2d44fc6",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d2/d235126a-e01b-46fa-bef9-e4caa2d44fc6?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f9a88a22-3751-4420-8f05-8cddcab55ba0",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f9/f9a88a22-3751-4420-8f05-8cddcab55ba0?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "db60d1db-7fee-4e46-b50d-b1852cce191d",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/db/db60d1db-7fee-4e46-b50d-b1852cce191d?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "7eada4b3-c68a-4b96-b3b4-2ecdf1dd833d",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/7e/7eada4b3-c68a-4b96-b3b4-2ecdf1dd833d?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "bf7d7e88-3d82-456c-9740-a1634b7ce996",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/bf/bf7d7e88-3d82-456c-9740-a1634b7ce996?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "c0af7181-09c2-4a99-8928-b84c96831974",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/c0/c0af7181-09c2-4a99-8928-b84c96831974?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ecb8b6ea-fbb9-4286-b93d-5848b14493c3",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ec/ecb8b6ea-fbb9-4286-b93d-5848b14493c3?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "3017068a-3587-4a1c-9de5-3e9d7e45ff06",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/30/3017068a-3587-4a1c-9de5-3e9d7e45ff06?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "1ea9166e-8548-402c-81f5-4aa28aec9f92",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/1e/1ea9166e-8548-402c-81f5-4aa28aec9f92?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "32cc26bf-9d1b-4e8f-b3ef-01bf2a0d2bd9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/32/32cc26bf-9d1b-4e8f-b3ef-01bf2a0d2bd9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "0a675a8e-9b03-44d1-bf11-bbe7e63a9d99",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/0a/0a675a8e-9b03-44d1-bf11-bbe7e63a9d99?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "2c48b176-cf4e-432b-8547-669ad86f3817",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/2c/2c48b176-cf4e-432b-8547-669ad86f3817?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "e75db544-3585-4ab9-9f06-210da0d17002",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/e7/e75db544-3585-4ab9-9f06-210da0d17002?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "3a724011-02c7-4df3-90c7-de6758853fed",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/3a/3a724011-02c7-4df3-90c7-de6758853fed?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "36f442b4-4954-4afe-8bdf-5f4fc0d65b0f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/36/36f442b4-4954-4afe-8bdf-5f4fc0d65b0f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "2ebae1c2-15ee-449d-bab9-fa29978aa4ef",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/2e/2ebae1c2-15ee-449d-bab9-fa29978aa4ef?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "aeb8ac66-3fab-4430-99b8-ffdb0bd7041f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ae/aeb8ac66-3fab-4430-99b8-ffdb0bd7041f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "7ed36c15-42e4-490f-916a-cbf3414e0913",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/7e/7ed36c15-42e4-490f-916a-cbf3414e0913?rule=mo-1600.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "mobileAdId": "54949712259072",
+   "make": {
+    "key": "PORSCHE",
+    "localized": "Porsche"
+   },
+   "model": "996",
+   "modelDescription": "911 Carrera 4 Cabriolet",
+   "condition": "USED",
+   "category": "Cabrio/Roadster",
+   "firstRegistration": "199905",
+   "mileage": 233500,
+   "power": 221,
+   "cubicCapacity": 3387,
+   "fuel": "PETROL",
+   "gearbox": "AUTOMATIC_GEAR",
+   "exteriorColor": "Schwarz",
+   "doors": "2/3",
+   "numSeats": 4,
+   "price": {
+    "consumerPriceGross": 24990,
+    "currency": "EUR"
+   },
+   "features": [
+    "BRD",
+    "Gepflegt",
+    "HU neu"
+   ],
+   "modificationDate": "2026-12-08T18:02:58",
+   "images": [
+    {
+     "hash": "57d0f852-1cdd-44ce-a74e-acf97e612ff5",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/57/57d0f852-1cdd-44ce-a74e-acf97e612ff5?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "019a5cdc-733d-4c42-90a8-d2416fb80171",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/01/019a5cdc-733d-4c42-90a8-d2416fb80171?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b5facace-c0d7-4cb6-9e5f-0bb00e4f3238",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b5/b5facace-c0d7-4cb6-9e5f-0bb00e4f3238?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "c2185e95-218d-4c00-90e8-6ab0bb476c08",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/c2/c2185e95-218d-4c00-90e8-6ab0bb476c08?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "e5c448f0-ebd8-4704-a1f1-50cca049af2f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/e5/e5c448f0-ebd8-4704-a1f1-50cca049af2f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "52fc6e9a-acd3-42e6-b628-910670b2cfb4",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/52/52fc6e9a-acd3-42e6-b628-910670b2cfb4?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "73e49f3a-197e-43fb-97ac-1e28e0c68574",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/73/73e49f3a-197e-43fb-97ac-1e28e0c68574?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "54760921-c38f-4f78-bc26-f8c133d98cac",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/54/54760921-c38f-4f78-bc26-f8c133d98cac?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "97f378db-4c1e-4a36-b820-096005f7aa08",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/97/97f378db-4c1e-4a36-b820-096005f7aa08?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "549be2a7-1930-499b-a519-a16b1fbaf570",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/54/549be2a7-1930-499b-a519-a16b1fbaf570?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "2f5bd874-a5bd-438e-89cf-382e2b0b2235",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/2f/2f5bd874-a5bd-438e-89cf-382e2b0b2235?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "52068b16-53ad-4412-ae2a-76994325d424",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/52/52068b16-53ad-4412-ae2a-76994325d424?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d85689aa-d365-48c9-90f4-8a0408ecf00e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d8/d85689aa-d365-48c9-90f4-8a0408ecf00e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "be72f8dc-9009-412f-8b82-0670fb99d68a",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/be/be72f8dc-9009-412f-8b82-0670fb99d68a?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "b6ee2c64-e3b2-47e0-bc50-5a064d39e770",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/b6/b6ee2c64-e3b2-47e0-bc50-5a064d39e770?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "9947c63c-0f6a-4b23-b7d3-338baa5fe85d",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/99/9947c63c-0f6a-4b23-b7d3-338baa5fe85d?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "de1f7d52-e65d-4c7e-a9ff-4abc70dc0729",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/de/de1f7d52-e65d-4c7e-a9ff-4abc70dc0729?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d8d2de93-5f86-4cb3-b133-b7244044b9d2",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d8/d8d2de93-5f86-4cb3-b133-b7244044b9d2?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "103b0db1-01bb-44c0-9570-1d83022d18e8",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/10/103b0db1-01bb-44c0-9570-1d83022d18e8?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "bebecc88-a2be-474a-923e-3afb83b12c5f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/be/bebecc88-a2be-474a-923e-3afb83b12c5f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "23a34904-611a-491d-a771-a1e809a7a059",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/23/23a34904-611a-491d-a771-a1e809a7a059?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "667d83d9-0e31-4e86-8e5b-a6837625080e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/66/667d83d9-0e31-4e86-8e5b-a6837625080e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f3e1a6a3-a928-4406-9703-a481a796443c",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f3/f3e1a6a3-a928-4406-9703-a481a796443c?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f59348f5-f55d-4fbb-acb7-7b6cad03c70e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f5/f59348f5-f55d-4fbb-acb7-7b6cad03c70e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "23c55bc2-253d-4955-ac53-6c6aaeb6addf",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/23/23c55bc2-253d-4955-ac53-6c6aaeb6addf?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "cbc424c0-ddfa-4ccb-9f58-c1bc4c2ca7e3",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/cb/cbc424c0-ddfa-4ccb-9f58-c1bc4c2ca7e3?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "459dbc5b-bda4-4553-beb0-e795238515b9",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/45/459dbc5b-bda4-4553-beb0-e795238515b9?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "9d65492b-1991-41f1-8dc3-2edbc4e9a7f7",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/9d/9d65492b-1991-41f1-8dc3-2edbc4e9a7f7?rule=mo-1600.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "mobileAdId": "44883305366304",
+   "make": {
+    "key": "PORSCHE",
+    "localized": "Porsche"
+   },
+   "model": "996",
+   "modelDescription": "911 Turbo Coupe Unfallfrei-Scheckheft-BRD",
+   "condition": "USED",
+   "category": "Sportwagen/Coupé",
+   "firstRegistration": "200107",
+   "mileage": 85477,
+   "power": 309,
+   "cubicCapacity": 3600,
+   "fuel": "PETROL",
+   "gearbox": "MANUAL_GEAR",
+   "exteriorColor": "Silber",
+   "doors": "2/3",
+   "numSeats": 4,
+   "emissionClass": "Euro 3",
+   "price": {
+    "consumerPriceGross": 89990,
+    "currency": "EUR"
+   },
+   "features": [
+    "Deutsch",
+    "Erstlack",
+    "HU neu"
+   ],
+   "modificationDate": "2026-12-08T20:13:59",
+   "images": [
+    {
+     "hash": "97af176b-2c2b-4b44-958a-baf597df7ae0",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/97/97af176b-2c2b-4b44-958a-baf597df7ae0?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f66e9e29-c3e6-497b-ab02-5ecff1858841",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f6/f66e9e29-c3e6-497b-ab02-5ecff1858841?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "4ece59ec-4fde-4a43-ba13-e8951228497f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/4e/4ece59ec-4fde-4a43-ba13-e8951228497f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "f87e7884-1970-4372-ae21-8587a435fd0f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/f8/f87e7884-1970-4372-ae21-8587a435fd0f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "d2064dc9-9667-4029-a685-f733f5399929",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/d2/d2064dc9-9667-4029-a685-f733f5399929?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "09e7527a-b591-49dd-a8c4-f2a97e16dc59",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/09/09e7527a-b591-49dd-a8c4-f2a97e16dc59?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "84c2085c-0738-45ff-a06b-fc8635713d1d",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/84/84c2085c-0738-45ff-a06b-fc8635713d1d?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "1fac54df-f20a-495f-8e7f-826950223f06",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/1f/1fac54df-f20a-495f-8e7f-826950223f06?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "c1375b20-1869-43ea-a825-98045e48236b",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/c1/c1375b20-1869-43ea-a825-98045e48236b?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "263fb6d8-bd66-4b0b-84f9-724a796cc15d",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/26/263fb6d8-bd66-4b0b-84f9-724a796cc15d?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ccfe255f-55e9-4be9-8723-f9b7692e856a",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/cc/ccfe255f-55e9-4be9-8723-f9b7692e856a?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "26cb9124-2af8-4f74-a56a-a34d1297ead4",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/26/26cb9124-2af8-4f74-a56a-a34d1297ead4?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "18901460-ec4e-4c8a-8727-7c02d80ebe3d",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/18/18901460-ec4e-4c8a-8727-7c02d80ebe3d?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "35c7ea33-1e6e-4d41-b69a-9bf28c8d9205",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/35/35c7ea33-1e6e-4d41-b69a-9bf28c8d9205?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "e9d2e13a-01d9-4619-86c8-38efef81ff37",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/e9/e9d2e13a-01d9-4619-86c8-38efef81ff37?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "ef42c83c-e65d-4592-b4a2-74253f4a03cd",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/ef/ef42c83c-e65d-4592-b4a2-74253f4a03cd?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "7a2d0560-6710-401f-a3f2-0408ee27fd73",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/7a/7a2d0560-6710-401f-a3f2-0408ee27fd73?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "a587f9a3-5cdd-48b6-a95d-357eeef45e6e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/a5/a587f9a3-5cdd-48b6-a95d-357eeef45e6e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "5680b256-99ac-42a8-aa88-f85a3cda782e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/56/5680b256-99ac-42a8-aa88-f85a3cda782e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "a45fcb63-4786-4f8a-92db-1d1a4c451e9e",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/a4/a45fcb63-4786-4f8a-92db-1d1a4c451e9e?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "a865d81e-fab0-451b-aaf7-7749ddfb1fe8",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/a8/a865d81e-fab0-451b-aaf7-7749ddfb1fe8?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "88f06789-99fc-46a8-afdd-c8d782486042",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/88/88f06789-99fc-46a8-afdd-c8d782486042?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "685ae074-0184-48fe-a5f5-951bcec6bf36",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/68/685ae074-0184-48fe-a5f5-951bcec6bf36?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "20c4ecfc-daef-4f30-8edf-d9b1818a274f",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/20/20c4ecfc-daef-4f30-8edf-d9b1818a274f?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "c6b8bc11-1537-4420-9a7b-b42859b273a6",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/c6/c6b8bc11-1537-4420-9a7b-b42859b273a6?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "56ad8d5e-ff69-462b-9c3d-45b99a02c215",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/56/56ad8d5e-ff69-462b-9c3d-45b99a02c215?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "571732a6-3401-43c7-b68a-b0d05fbdb2bb",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/57/571732a6-3401-43c7-b68a-b0d05fbdb2bb?rule=mo-1600.jpg"
+     }
+    },
+    {
+     "hash": "7ed36c15-42e4-490f-916a-cbf3414e0913",
+     "sizes": {
+      "xxxl": "https://img.classistatic.de/api/v1/mo-prod/images/7e/7ed36c15-42e4-490f-916a-cbf3414e0913?rule=mo-1600.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}

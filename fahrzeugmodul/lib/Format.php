@@ -4,19 +4,49 @@ declare(strict_types=1);
 // Anzeigeformate für Fahrzeugdaten.
 final class Format
 {
+    // Verkaufskürzel aus mobile.de-Titeln, die auf der Website nicht in die Überschrift gehören.
+    private const KUERZEL = ['BRD', 'DE', 'TOP', 'KLAPPE', 'SCHECKHEFT', 'UNFALLFREI', 'NEUWERTIG', 'APPROVED',
+        'GUTER', 'ZUSTAND', 'TÜV', 'NEU', 'DEUTSCH', 'ERSTLACK', 'GEPFLEGT', 'GARANTIE', 'SCHALTER', 'VOLL'];
+    private const ELFER_GENERATIONEN = ['964', '993', '996', '997', '991', '992'];
+
     public static function titel(array $f): string
     {
         if (!empty($f['eigener_titel'])) {
             return $f['eigener_titel'];
         }
-        $teile = [$f['marke'], $f['modell']];
-        // modellbeschreibung beginnt oft schon mit dem Modell ("911 Carrera 4S")
-        if ($f['modellbeschreibung'] !== '' && !str_starts_with(mb_strtolower($f['modellbeschreibung']), mb_strtolower((string) $f['modell']))) {
-            $teile[] = $f['modellbeschreibung'];
-        } elseif ($f['modellbeschreibung'] !== '') {
-            $teile = [$f['marke'], $f['modellbeschreibung']];
+        $marke = trim((string) $f['marke']);
+        $modell = trim((string) $f['modell']);
+        $beschreibung = self::bereinige((string) $f['modellbeschreibung']);
+
+        // Porsche 996 + "911 Carrera 2 Coupé" -> "Porsche 911 Carrera 2 Coupé (996)"
+        if (strcasecmp($marke, 'Porsche') === 0 && in_array($modell, self::ELFER_GENERATIONEN, true)
+            && preg_match('/^911\b\s*(.*)$/u', $beschreibung, $m)) {
+            $rest = trim(preg_replace('/^' . $modell . '\b\s*/u', '', $m[1]));
+            return trim("$marke 911 $rest") . " ($modell)";
+        }
+        $teile = [$marke, $modell];
+        // Beschreibung beginnt oft schon mit dem Modell ("911 Carrera 4S")
+        if ($beschreibung !== '' && str_starts_with(mb_strtolower($beschreibung), mb_strtolower($modell))) {
+            $teile = [$marke, $beschreibung];
+        } elseif ($beschreibung !== '') {
+            $teile[] = $beschreibung;
         }
         return trim(implode(' ', array_filter($teile)));
+    }
+
+    /** Schneidet angehängte Verkaufskürzel ab ("… BRD-TOP-KLAPPE") und setzt "Coupé". */
+    public static function bereinige(string $text): string
+    {
+        $behalten = [];
+        foreach (preg_split('/\s+/u', trim($text)) ?: [] as $wort) {
+            $teile = array_map(fn($t) => mb_strtoupper($t), explode('-', $wort));
+            $istKuerzel = (count($teile) > 1 && array_intersect($teile, self::KUERZEL)) || in_array(mb_strtoupper($wort), ['BRD'], true);
+            if ($istKuerzel) {
+                break;
+            }
+            $behalten[] = $wort;
+        }
+        return preg_replace('/\bCoupe\b/u', 'Coupé', implode(' ', $behalten));
     }
 
     public static function preis(?int $euro): string

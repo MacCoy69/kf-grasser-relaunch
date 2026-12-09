@@ -345,6 +345,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--indischrot);outline
 .fz-bild img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .fz-bild:hover img{transform:scale(1.03)}
 .fz-bild-gross{grid-column:1/-1;aspect-ratio:3/2}
+.fz-bild{position:relative}
+.fz-bild[hidden]{display:none}
+.fz-bild-mehr{position:absolute;inset:0;display:grid;place-items:center;background:rgba(18,16,15,.55);color:#fff;font-family:var(--grotesk);font-weight:600;font-size:1rem;letter-spacing:.02em}
 .fz-bild:focus-visible{outline:2px solid var(--indischrot);outline-offset:2px}
 .fz-seite{display:grid;gap:.8rem}
 @media (min-width:900px){.fz-seite{position:sticky;top:90px}}
@@ -372,5 +375,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--indischrot);outline
 .fz-lb-vor{right:16px;top:50%;transform:translateY(-50%)}
 .feld-honig{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .bestand a.modell{text-decoration:none}
+.bestand tbody tr:has(a.modell){position:relative;cursor:pointer}
+.bestand a.modell::after{content:"";position:absolute;inset:0}
 .bestand a.modell:hover,.bestand a.modell:focus-visible{text-decoration:underline;text-decoration-color:var(--indischrot);text-underline-offset:.2em}
 @media (prefers-reduced-motion:reduce){.fz-karte img,.fz-bild img{transition:none}}

@@ -7,7 +7,7 @@ return [
     // Öffentliche Basis-URL ohne Schrägstrich am Ende (für Canonical, Schema, Sitemap)
     'basis_url' => 'https://www.kfz-grasser.de',
 
-    // Datenquelle: 'beispiel' (Testdaten) oder 'mobilede'
+    // Datenquelle: 'beispiel' (Testdaten), 'startbestand' (aus der Händlerseite übernommen) oder 'mobilede'
     'quelle' => 'beispiel',
 
     // Zugang zur mobile.de Search-API (im Händlerbereich von mobile.de anlegen)

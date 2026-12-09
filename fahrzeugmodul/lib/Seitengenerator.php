@@ -310,11 +310,20 @@ final class Seitengenerator
 
         // Galerie: erstes Bild groß, weitere als Raster; Klick öffnet Großansicht.
         $galerie = '';
+        $anzahl = count($f['bilder']);
+        $sichtbar = 5; // ein großes, vier kleine; der Rest nur in der Großansicht
         foreach ($f['bilder'] as $i => $bild) {
             $gross = Bilder::pfad((int) $f['id'], $bild['datei'], 1600);
             $alt = $f['titel'] . ', Bild ' . ($i + 1);
-            $galerie .= '<a class="fz-bild' . ($i === 0 ? ' fz-bild-gross' : '') . '" href="' . e($gross) . '" data-index="' . $i . '">'
-                . self::bildTag($f, $bild, $i === 0 ? '(max-width:899px) 100vw, 62vw' : '(max-width:899px) 50vw, 20vw', $alt, $i > 0) . '</a>';
+            if ($i >= $sichtbar) {
+                $galerie .= '<a class="fz-bild fz-bild-weitere" href="' . e($gross) . '" data-index="' . $i . '" data-alt="' . e($alt) . '" hidden></a>';
+                continue;
+            }
+            $mehr = ($i === $sichtbar - 1 && $anzahl > $sichtbar)
+                ? '<span class="fz-bild-mehr" aria-hidden="true">+ ' . ($anzahl - $sichtbar) . ' Fotos</span>' : '';
+            $label = $mehr !== '' ? ' aria-label="Alle ' . $anzahl . ' Fotos ansehen"' : '';
+            $galerie .= '<a class="fz-bild' . ($i === 0 ? ' fz-bild-gross' : '') . '" href="' . e($gross) . '" data-index="' . $i . '"' . $label . '>'
+                . self::bildTag($f, $bild, $i === 0 ? '(max-width:899px) 100vw, 62vw' : '(max-width:899px) 50vw, 20vw', $alt, $i > 0) . $mehr . '</a>';
         }
         if ($galerie === '') {
             $galerie = self::platzhalter();
@@ -423,7 +432,7 @@ final class Seitengenerator
   if (!links.length || !box || !box.showModal) return;
   var img = document.createElement("img"), i = 0;
   box.insertBefore(img, box.firstChild);
-  function zeige(n) { i = (n + links.length) % links.length; img.src = links[i].getAttribute("href"); img.alt = links[i].querySelector("img").alt; }
+  function zeige(n) { i = (n + links.length) % links.length; var a = links[i], b = a.querySelector("img"); img.src = a.getAttribute("href"); img.alt = b ? b.alt : (a.getAttribute("data-alt") || ""); }
   links.forEach(function (a, n) { a.addEventListener("click", function (e) { e.preventDefault(); zeige(n); box.showModal(); }); });
   box.querySelector(".fz-lb-zu").addEventListener("click", function () { box.close(); });
   box.querySelector(".fz-lb-vor").addEventListener("click", function () { zeige(i + 1); });

@@ -19,6 +19,9 @@ final class Abgleich
     public static function quelle(): Quelle
     {
         $c = fm_config();
+        if (($c['quelle'] ?? 'beispiel') === 'startbestand') {
+            return new BeispielQuelle(FM_ORDNER . '/startbestand/inserate.json', 'Startbestand (mobile.de-Händlerseite)');
+        }
         if (($c['quelle'] ?? 'beispiel') === 'mobilede') {
             $m = $c['mobilede'];
             return new MobileDeQuelle($m['benutzer'], $m['passwort'], (string) $m['kundennummer'], $m['basis'] ?? 'https://services.mobile.de');
@@ -104,7 +107,7 @@ final class Abgleich
         if ($alt === false) {
             $werte['mobile_id'] = $inserat['mobile_id'];
             $werte['quelle'] = 'mobilede';
-            $werte['slug'] = Slug::frei(Slug::aus($inserat['marke'], $inserat['modell'], $inserat['modellbeschreibung']));
+            $werte['slug'] = Slug::frei(Slug::aus(Format::titel(['eigener_titel' => null] + $inserat)));
             $werte['sortierung'] = (int) $db->query('SELECT COALESCE(MIN(sortierung), 0) - 1 FROM fahrzeuge')->fetchColumn();
             $spalten = array_keys($werte);
             $db->prepare('INSERT INTO fahrzeuge (' . implode(',', $spalten) . ') VALUES (' . implode(',', array_fill(0, count($spalten), '?')) . ')')
