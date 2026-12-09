@@ -151,6 +151,9 @@ if (!Sitzung::angemeldet()) {
       </form>
     </section>
     <?php
+} elseif ($seite === 'anleitung') {
+    $titel = 'Kurzanleitung';
+    require __DIR__ . '/anleitung.php';
 } elseif ($seite === 'bearbeiten' || $seite === 'neu') {
     $f = $seite === 'neu' ? null : Verwaltung::fahrzeug((int) ($_GET['id'] ?? 0));
     if ($seite === 'bearbeiten' && !$f) {
@@ -344,7 +347,7 @@ $inhalt = (string) ob_get_clean();
 <header class="a-kopf">
   <a href="index.php" class="a-logo"><img src="../img/logo-grasser.svg" alt="Grasser" width="120" height="44"></a>
   <?php if (Sitzung::angemeldet()): ?>
-    <nav><a href="../index.html" target="_blank" rel="noopener">Website ↗</a><?= knopf('abmelden', 'Abmelden', [], 'k-klein') ?></nav>
+    <nav><a href="index.php?seite=anleitung"<?= $seite === 'anleitung' ? ' aria-current="page"' : '' ?>>Anleitung</a><a href="../index.html" target="_blank" rel="noopener">Website ↗</a><?= knopf('abmelden', 'Abmelden', [], 'k-klein') ?></nav>
   <?php endif; ?>
 </header>
 <main class="a-inhalt">

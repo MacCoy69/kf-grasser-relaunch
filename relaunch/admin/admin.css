@@ -2,7 +2,7 @@
 body.admin{background:var(--papier-warm);font-family:var(--grotesk);font-size:15px;line-height:1.5}
 .a-kopf{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem var(--rand);background:var(--papier);border-bottom:1px solid var(--linie)}
 .a-kopf nav{display:flex;align-items:center;gap:1rem}
-.a-kopf nav a{color:var(--tinte-matt);text-decoration:none;font-size:.9rem}
+.a-kopf nav a{color:var(--tinte-matt);text-decoration:none;font-size:.9rem;white-space:nowrap}
 .a-logo img{display:block;width:120px;height:auto}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .a-logo img{filter:invert(1)}}
 .a-inhalt{max-width:1000px;margin:0 auto;padding:1.5rem var(--rand) 4rem;display:grid;gap:1.25rem}
@@ -68,3 +68,17 @@ body.admin{background:var(--papier-warm);font-family:var(--grotesk);font-size:15
 .a-hochladen label{font-weight:600}
 .a-hochladen button{justify-self:start}
 .a-anmelden{max-width:380px;margin:8vh auto 0;display:grid;gap:.6rem}
+/* Kurzanleitung */
+.a-anleitung{max-width:72ch}
+.a-anleitung h2{font-size:1.15rem;margin-bottom:.5rem}
+.a-anleitung p,.a-anleitung ul,.a-anleitung ol{margin:0 0 .7rem;font-size:1rem;line-height:1.6}
+.a-anleitung ul,.a-anleitung ol{padding-left:1.3rem}
+.a-anleitung li{margin-bottom:.35rem}
+.a-kopf nav a[aria-current="page"]{color:var(--indischrot);font-weight:600}
+@media print{
+  body.admin{background:#fff}
+  .a-kopf nav,.a-druck-aus{display:none !important}
+  .a-inhalt{padding:0;max-width:none}
+  .a-karte{border:0;padding:0;break-inside:avoid}
+  .a-anleitung{max-width:none}
+}
