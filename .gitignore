@@ -53,3 +53,9 @@ preisliste-grasser.md
 recherche/
 Claude outputs/
 _to_delete/
+
+# Fahrzeugmodul: Zugangsdaten, Datenbank, Protokolle und erzeugte Seiten
+fahrzeugmodul/config.php
+fahrzeugmodul/daten/
+relaunch/fahrzeuge/
+relaunch/sitemap.xml

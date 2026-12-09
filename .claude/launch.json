@@ -25,6 +25,20 @@
         "-c-1"
       ],
       "port": 3002
+    },
+    {
+      "name": "Relaunch PHP",
+      "runtimeExecutable": "php",
+      "runtimeArgs": [
+        "-S",
+        "localhost:3003",
+        "-t",
+        "relaunch"
+      ],
+      "port": 3003,
+      "env": {
+        "FM_MAIL_LOG": "1"
+      }
     }
   ]
 }

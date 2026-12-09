@@ -312,3 +312,64 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--indischrot);outline
 .komfort b{display:block;font-family:var(--grotesk);font-weight:600;font-size:1rem}
 .komfort p{margin-top:.35rem;color:var(--tinte-matt);font-size:.97rem;max-width:44ch}
 @media (min-width:900px){.komfort{grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--linie)}.komfort li{border-bottom:0;padding:1.5rem 1.5rem 1.5rem 0}.komfort li + li{border-left:1px solid var(--linie);padding-left:1.5rem}}
+
+/* ---------- Fahrzeugmodul ---------- */
+.fz-filter{display:grid;gap:1rem;grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;padding:1.2rem 0;border-top:1px solid var(--linie);border-bottom:1px solid var(--linie);margin-bottom:clamp(1.5rem,4vw,2.5rem)}
+@media (min-width:900px){.fz-filter{grid-template-columns:repeat(4,minmax(0,1fr)) auto}}
+.fz-filter .feld select{font-family:var(--grotesk);font-size:16px;color:var(--tinte);background:var(--papier);border:1px solid var(--linie);padding:.6rem .7rem;min-height:44px;width:100%}
+.fz-filter label{font-family:var(--grotesk);font-size:.8rem;font-weight:600}
+.fz-treffer{font-family:var(--grotesk);font-size:.85rem;color:var(--tinte-matt);grid-column:1/-1;margin:0}
+@media (min-width:900px){.fz-treffer{grid-column:auto;padding-bottom:.7rem}}
+.fz-raster{list-style:none;margin:0;padding:0;display:grid;gap:clamp(1.25rem,3vw,2rem);grid-template-columns:minmax(0,1fr)}
+@media (min-width:680px){.fz-raster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1000px){.fz-raster{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.fz-karte[hidden]{display:none}
+.fz-karte a{display:block;text-decoration:none;color:inherit;height:100%;border:1px solid var(--linie);background:var(--papier)}
+.fz-karte figure{margin:0;overflow:hidden;aspect-ratio:4/3;background:var(--papier-warm)}
+.fz-karte img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fz-karte a:hover img,.fz-karte a:focus-visible img{transform:scale(1.035)}
+.fz-karte-text{padding:1.1rem 1.2rem 1.3rem;display:grid;gap:.35rem}
+.fz-karte h2{font-size:1.12rem;line-height:1.25}
+.fz-karte-daten{font-family:var(--grotesk);font-size:.84rem;color:var(--tinte-matt);margin:0}
+.fz-karte-preis{font-family:var(--grotesk);font-weight:700;font-size:1.15rem;margin:.3rem 0 0}
+.fz-karte a:focus-visible{outline:2px solid var(--indischrot);outline-offset:2px}
+.fz-keine{font-family:var(--grotesk);margin-top:1.5rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.fz-keine[hidden]{display:none}
+.fz-ohnebild{display:grid;place-items:center;width:100%;height:100%;min-height:12rem;aspect-ratio:4/3;background:var(--papier-warm);border:1px solid var(--linie)}
+.fz-ohnebild span{font-family:var(--grotesk);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--tinte-matt)}
+.fz-kopf{display:grid;gap:clamp(1.5rem,4vw,3rem);grid-template-columns:minmax(0,1fr);margin-top:1.5rem}
+@media (min-width:900px){.fz-kopf{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:start}}
+.fz-galerie{display:grid;gap:.5rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.fz-bild{display:block;overflow:hidden;background:var(--papier-warm);aspect-ratio:4/3}
+.fz-bild img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fz-bild:hover img{transform:scale(1.03)}
+.fz-bild-gross{grid-column:1/-1;aspect-ratio:3/2}
+.fz-bild:focus-visible{outline:2px solid var(--indischrot);outline-offset:2px}
+.fz-seite{display:grid;gap:.8rem}
+@media (min-width:900px){.fz-seite{position:sticky;top:90px}}
+.fz-seite h1{font-size:clamp(1.7rem,3.6vw,2.4rem)}
+.fz-preis{font-family:var(--grotesk);font-weight:700;font-size:clamp(1.6rem,3vw,2rem);color:var(--indischrot);margin:0}
+.fz-preis-zusatz{font-family:var(--grotesk);font-size:.82rem;color:var(--tinte-matt);margin:-.5rem 0 0}
+.fz-kerndaten{grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.fz-kerndaten{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:900px){.fz-kerndaten{grid-template-columns:minmax(0,1fr)}}
+.fz-text-raster{display:grid;gap:clamp(2rem,5vw,4rem);grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){.fz-text-raster{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+.fz-h2{font-size:clamp(1.4rem,2.8vw,1.9rem);margin:.55rem 0 1rem}
+.fz-h3{font-size:1.05rem;margin:1.8rem 0 .3rem}
+.fz-text p{margin:0 0 .9rem;max-width:62ch}
+.fz-envkv{grid-template-columns:minmax(0,1fr)}
+.fz-verkauft{font-family:var(--grotesk);border:1.5px solid var(--indischrot);padding:.9rem 1.1rem;margin-top:1.2rem}
+.fz-verkauft a{color:var(--indischrot)}
+.fz-lightbox{border:0;padding:0;background:transparent;max-width:min(96vw,1600px);max-height:92vh;overflow:visible}
+.fz-lightbox::backdrop{background:rgba(10,9,8,.92)}
+.fz-lightbox img{display:block;max-width:min(96vw,1600px);max-height:88vh;width:auto;height:auto;margin:auto}
+.fz-lightbox button{position:fixed;min-width:48px;min-height:48px;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.35);font-size:1.6rem;line-height:1;cursor:pointer}
+.fz-lightbox button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.fz-lb-zu{top:16px;right:16px}
+.fz-lb-zurueck{left:16px;top:50%;transform:translateY(-50%)}
+.fz-lb-vor{right:16px;top:50%;transform:translateY(-50%)}
+.feld-honig{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.bestand a.modell{text-decoration:none}
+.bestand a.modell:hover,.bestand a.modell:focus-visible{text-decoration:underline;text-decoration-color:var(--indischrot);text-underline-offset:.2em}
+@media (prefers-reduced-motion:reduce){.fz-karte img,.fz-bild img{transition:none}}
