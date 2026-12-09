@@ -128,6 +128,24 @@
         ],
         "createdAt": "2026-11-20T17:57:36.068Z",
         "reason": "Fehlalarm: Inhalte der Bänder .block sind über .innen (padding var(--rand)) eingerückt; Screenshots 375/1280px zeigen ausreichend Abstand"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "relaunch/fahrzeuge/*.html"
+        ],
+        "createdAt": "2026-12-09T13:07:19.174Z",
+        "reason": "Fehlalarm: Inhalte der Bänder .block sind über .innen (padding var(--rand)) eingerückt; erzeugte Fahrzeugseiten nutzen dieselben Bänder wie alle Seiten"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "relaunch/fahrzeuge/*.html"
+        ],
+        "createdAt": "2026-12-09T13:07:19.189Z",
+        "reason": "Eyebrow ist Bestandteil der vom Kunden am 03.11.2026 freigegebenen Designrichtung A (WEBSITE-STATUS.md), seitenweit einheitlich"
       }
     ]
   }
