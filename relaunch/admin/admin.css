@@ -1,0 +1,70 @@
+/* Adminbereich Fahrzeugmodul. Baut auf assets/stil.css auf. */
+body.admin{background:var(--papier-warm);font-family:var(--grotesk);font-size:15px;line-height:1.5}
+.a-kopf{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem var(--rand);background:var(--papier);border-bottom:1px solid var(--linie)}
+.a-kopf nav{display:flex;align-items:center;gap:1rem}
+.a-kopf nav a{color:var(--tinte-matt);text-decoration:none;font-size:.9rem}
+.a-logo img{display:block;width:120px;height:auto}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .a-logo img{filter:invert(1)}}
+.a-inhalt{max-width:1000px;margin:0 auto;padding:1.5rem var(--rand) 4rem;display:grid;gap:1.25rem}
+.a-inhalt h1{font-size:clamp(1.5rem,3vw,2rem)}
+.a-inhalt h2{font-size:1.1rem;margin-bottom:.6rem}
+.a-matt{color:var(--tinte-matt);font-weight:400;font-size:.9em}
+.a-karte{background:var(--papier);border:1px solid var(--linie);padding:clamp(1rem,3vw,1.5rem)}
+.a-kopfzeile{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+.a-zurueck{color:var(--tinte-matt);text-decoration:none}
+.a-meldung{padding:.8rem 1rem;border-left:4px solid #2f7d4f;background:var(--papier);margin:0}
+.a-meldung.fehler{border-left-color:var(--indischrot);color:var(--indischrot);font-weight:600}
+.a-stand{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.a-stand p{margin:.2rem 0}
+.a-stand.stoerung{border-color:var(--indischrot)}
+/* Knöpfe */
+.k-form{display:inline}
+.k-haupt,.k-zweit,.k-klein,.k-symbol{font-family:var(--grotesk);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1.5px solid var(--indischrot)}
+.k-haupt{background:var(--indischrot);color:var(--papier);padding:.6rem 1.2rem}
+.k-zweit{background:var(--papier);color:var(--indischrot);padding:.6rem 1.1rem}
+.k-klein{background:var(--papier);color:var(--tinte);border-color:var(--linie);padding:.4rem .8rem;font-size:.85rem}
+.k-symbol{background:var(--papier);color:var(--tinte);border-color:var(--linie);min-width:44px;font-size:1.1rem;padding:0}
+.k-symbol.an{color:var(--indischrot);border-color:var(--indischrot)}
+.k-gefahr{color:var(--indischrot);border-color:var(--indischrot)}
+.k-haupt:hover,.k-zweit:hover,.k-klein:hover,.k-symbol:hover{filter:brightness(.95)}
+:is(.k-haupt,.k-zweit,.k-klein,.k-symbol):focus-visible{outline:2px solid var(--indischrot);outline-offset:2px}
+/* Liste */
+.a-liste{list-style:none;margin:0;padding:0}
+.a-liste li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:.4rem 1rem;align-items:center;padding:.75rem 0;border-top:1px solid var(--linie)}
+.a-liste li:first-child{border-top:0}
+.a-liste li.aus{opacity:.55}
+@media (min-width:700px){.a-liste li{grid-template-columns:96px minmax(0,1fr) auto}}
+.a-liste .a-text{display:grid;gap:.15rem}
+.a-liste .a-text a{color:var(--tinte);text-decoration:none}
+.a-liste .a-text a:hover{text-decoration:underline}
+.a-werkzeuge{display:flex;gap:.4rem;flex-wrap:wrap;grid-column:1/-1}
+@media (min-width:700px){.a-werkzeuge{grid-column:auto}}
+.a-bild img,.a-ohnebild{display:block;width:96px;height:72px;object-fit:cover;background:var(--papier-warm)}
+.a-ohnebild{display:grid;place-items:center;font-size:.72rem;color:var(--tinte-matt);border:1px solid var(--linie)}
+.a-marke{display:inline-block;justify-self:start;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--indischrot);border:1px solid var(--indischrot);padding:.05rem .4rem}
+.a-marke.grau{color:var(--tinte-matt);border-color:var(--linie)}
+/* Formulare */
+.a-formular{display:grid;gap:.45rem}
+.a-formular label{font-weight:600;font-size:.88rem;margin-top:.5rem}
+.a-formular input:not([type=checkbox]):not([type=file]),.a-formular select,.a-formular textarea{font:inherit;font-size:16px;color:var(--tinte);background:var(--papier);border:1px solid var(--linie);padding:.6rem .7rem;min-height:44px;width:100%}
+.a-formular textarea{resize:vertical;font-family:var(--serif,inherit)}
+.a-formular :is(input,select,textarea):focus-visible{outline:2px solid var(--indischrot);outline-offset:1px}
+.a-formular button{justify-self:start;margin-top:.8rem}
+.a-check{display:flex;gap:.6rem;align-items:flex-start;font-weight:400 !important}
+.a-check input{width:20px;height:20px;margin-top:.15rem;accent-color:var(--indischrot)}
+.a-raster{grid-template-columns:minmax(0,1fr);gap:.2rem 1rem}
+@media (min-width:640px){.a-raster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.a-raster>div{display:grid;gap:.35rem}
+.a-raster .breit{grid-column:1/-1}
+.a-quelltext{white-space:pre-wrap;font-size:.85rem;background:var(--papier-warm);padding:.8rem;max-height:16rem;overflow:auto}
+.a-aktionen{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--linie)}
+/* Bilder */
+.a-bilder{list-style:none;margin:.8rem 0 1.2rem;padding:0;display:grid;gap:.8rem;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.a-bilder li{border:1px solid var(--linie);background:var(--papier)}
+.a-bilder li.aus img{opacity:.35}
+.a-bilder img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.a-bild-leiste{display:flex;flex-wrap:wrap;gap:.3rem;padding:.4rem;align-items:center}
+.a-hochladen{display:grid;gap:.5rem;padding-top:1rem;border-top:1px solid var(--linie)}
+.a-hochladen label{font-weight:600}
+.a-hochladen button{justify-self:start}
+.a-anmelden{max-width:380px;margin:8vh auto 0;display:grid;gap:.6rem}

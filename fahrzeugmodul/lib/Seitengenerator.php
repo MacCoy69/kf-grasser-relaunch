@@ -27,8 +27,8 @@ final class Seitengenerator
         foreach ($alle as $f) {
             $datei = $f['slug'] . '.html';
             $erwartet[] = $datei;
-            // Ausgeblendete aktive Fahrzeuge bekommen keine Seite.
-            if ($f['status'] === 'aktiv' && (int) $f['ausgeblendet'] === 1) {
+            // Ausgeblendete Fahrzeuge bekommen keine Seite (Weiterleitung zur Übersicht).
+            if ((int) $f['ausgeblendet'] === 1) {
                 @unlink($ordner . '/' . $datei);
                 continue;
             }
@@ -595,11 +595,11 @@ final class Seitengenerator
         $zeilen = ["# Automatisch erzeugt vom Fahrzeugmodul. Nicht von Hand ändern."];
         $liste = fm_db()->query('SELECT h.alter_slug, f.slug, f.status, f.ausgeblendet FROM slug_historie h JOIN fahrzeuge f ON f.id = h.fahrzeug_id')->fetchAll();
         foreach ($liste as $r) {
-            $ziel = ($r['status'] === 'aktiv' && (int) $r['ausgeblendet'] === 1) ? '/fahrzeuge/' : '/fahrzeuge/' . $r['slug'] . '.html';
+            $ziel = (int) $r['ausgeblendet'] === 1 ? '/fahrzeuge/' : '/fahrzeuge/' . $r['slug'] . '.html';
             $zeilen[] = 'Redirect 301 /fahrzeuge/' . $r['alter_slug'] . '.html ' . $ziel;
         }
         // Ausgeblendete Fahrzeuge führen zur Übersicht statt ins Leere.
-        foreach (fm_db()->query("SELECT slug FROM fahrzeuge WHERE status = 'aktiv' AND ausgeblendet = 1")->fetchAll() as $r) {
+        foreach (fm_db()->query('SELECT slug FROM fahrzeuge WHERE ausgeblendet = 1')->fetchAll() as $r) {
             $zeilen[] = 'Redirect 302 /fahrzeuge/' . $r['slug'] . '.html /fahrzeuge/';
         }
         self::schreibe($ordner . '/.htaccess', implode("\n", $zeilen) . "\n");
