@@ -273,6 +273,7 @@ section{scroll-margin-top:84px}
 .feld-check label{font-weight:400;color:var(--tinte-matt);line-height:1.5}
 .formular .knopf{justify-self:start;cursor:pointer;font-size:.95rem}
 .formular-fehler{font-family:var(--grotesk);font-size:.88rem;color:var(--indischrot);font-weight:600}
+.formular-fehler.formular-ok{color:var(--tinte);border-left:3px solid var(--indischrot);padding-left:.8rem;font-weight:500}
 .formular-hinweis{font-family:var(--grotesk);font-size:.8rem;color:var(--tinte-matt)}
 .umkreis{font-family:var(--grotesk);font-size:.88rem;color:var(--tinte-matt);margin-top:1.3rem}
 .offen{border:1.5px dashed var(--indischrot);padding:.85rem 1rem;margin-top:1.4rem;font-family:var(--grotesk);font-size:.85rem;color:var(--tinte)}

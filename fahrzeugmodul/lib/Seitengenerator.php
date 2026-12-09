@@ -111,6 +111,7 @@ final class Seitengenerator
 <link rel="canonical" href="' . e($meta['url']) . '">
 <link rel="stylesheet" href="../assets/stil.css">
 <script src="../assets/menue.js" defer></script>
+<script src="../assets/formular.js" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="' . e($meta['url']) . '">
@@ -499,7 +500,7 @@ final class Seitengenerator
             <li><span>E-Mail</span><a href="mailto:mail@kfz-grasser.de">mail@kfz-grasser.de</a></li>
           </ul>
         </div>
-        <form class="formular" method="post" action="../anfrage.php">
+        <form class="formular" method="post" action="../anfrage.php" data-formular>
           <h2 class="formular-titel">Fahrzeuganfrage</h2>
           <input type="hidden" name="anliegen" value="Fahrzeug aus dem Bestand">
           <input type="hidden" name="fahrzeug" value="' . e($bezug) . '">

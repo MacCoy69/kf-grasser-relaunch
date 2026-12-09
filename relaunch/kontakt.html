@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://www.kfz-grasser.de/kontakt.html">
 <link rel="stylesheet" href="assets/stil.css">
 <script src="assets/menue.js" defer></script>
+<script src="assets/formular.js" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://www.kfz-grasser.de/kontakt.html">
@@ -70,7 +71,9 @@
         </div>
 
         <div id="anfrage">
-          <form class="formular" id="anfrageformular" novalidate>
+          <form class="formular" id="anfrageformular" method="post" action="anfrage.php" data-formular novalidate>
+            <input type="hidden" name="zurueck" value="kontakt.html">
+            <div class="feld feld-honig" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
             <h2 class="formular-titel">Anfrage senden</h2>
             <div class="feld">
               <label for="f-name">Name</label>
@@ -111,7 +114,6 @@
             </div>
             <p class="formular-fehler" id="formular-fehler" role="alert" hidden></p>
             <button class="knopf" type="submit">Anfrage senden</button>
-            <p class="formular-hinweis">Der Knopf öffnet Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an mail@kfz-grasser.de.</p>
           </form>
         </div>
       </div>
@@ -181,44 +183,6 @@
   </div>
 </footer>
 
-<script>
-// Kontaktformular: bis ein Formularziel feststeht, wird die Anfrage als vorbereitete E-Mail geöffnet.
-(function () {
-  var form = document.getElementById('anfrageformular');
-  var fehler = document.getElementById('formular-fehler');
-  if (!form) return;
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var f = form.elements;
-    var fehlt = [];
-    if (!f.name.value.trim()) fehlt.push('Name');
-    if (!f.email.value.trim() || !f.email.checkValidity()) fehlt.push('gültige E-Mail-Adresse');
-    if (!f.nachricht.value.trim()) fehlt.push('Nachricht');
-    if (!f.datenschutz.checked) fehlt.push('Einverständnis zur Datenverarbeitung');
-    form.querySelectorAll('[aria-invalid]').forEach(function (el) { el.removeAttribute('aria-invalid'); });
-    if (fehlt.length) {
-      fehler.textContent = 'Bitte ergänzen Sie: ' + fehlt.join(', ') + '.';
-      fehler.hidden = false;
-      ['name', 'email', 'nachricht', 'datenschutz'].forEach(function (n) {
-        var el = f[n];
-        var leer = el.type === 'checkbox' ? !el.checked : (!el.value.trim() || (n === 'email' && !el.checkValidity()));
-        if (leer) el.setAttribute('aria-invalid', 'true');
-      });
-      form.querySelector('[aria-invalid]').focus();
-      return;
-    }
-    fehler.hidden = true;
-    var betreff = 'Anfrage: ' + f.anliegen.value + (f.fahrzeug.value.trim() ? ' – ' + f.fahrzeug.value.trim() : '');
-    var text = 'Name: ' + f.name.value.trim() + '\n' +
-      'E-Mail: ' + f.email.value.trim() + '\n' +
-      (f.telefon.value.trim() ? 'Telefon: ' + f.telefon.value.trim() + '\n' : '') +
-      'Anliegen: ' + f.anliegen.value + '\n' +
-      (f.fahrzeug.value.trim() ? 'Fahrzeug: ' + f.fahrzeug.value.trim() + '\n' : '') +
-      '\n' + f.nachricht.value.trim() + '\n';
-    window.location.href = 'mailto:mail@kfz-grasser.de?subject=' + encodeURIComponent(betreff) + '&body=' + encodeURIComponent(text);
-  });
-})();
-</script>
 
 <script type="application/ld+json">
 {
