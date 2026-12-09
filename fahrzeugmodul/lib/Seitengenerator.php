@@ -567,8 +567,11 @@ final class Seitengenerator
         if ($aktiv !== []) {
             $zeilen = '';
             foreach ($aktiv as $f) {
-                $zeilen .= '<tr><td><a class="modell" href="fahrzeuge/' . e($f['slug']) . '.html">' . e($f['titel']) . '</a>'
-                    . ($f['kraftstoff'] ? '<span class="zusatz">' . e((string) $f['kraftstoff']) . ($f['getriebe'] ? ', ' . e((string) $f['getriebe']) : '') . '</span>' : '') . '</td>'
+                $vorschau = isset($f['bilder'][0])
+                    ? '<img class="fz-thumb" src="fahrzeuge/' . e(Bilder::pfad((int) $f['id'], $f['bilder'][0]['datei'], 480)) . '" width="96" height="72" loading="lazy" decoding="async" alt="">'
+                    : '<span class="fz-thumb fz-thumb-leer" aria-hidden="true"></span>';
+                $zeilen .= '<tr><td><div class="fz-zeile">' . $vorschau . '<div><a class="modell" href="fahrzeuge/' . e($f['slug']) . '.html">' . e($f['titel']) . '</a>'
+                    . ($f['kraftstoff'] ? '<span class="zusatz">' . e((string) $f['kraftstoff']) . ($f['getriebe'] ? ', ' . e((string) $f['getriebe']) : '') . '</span>' : '') . '</div></div></td>'
                     . '<td class="zahl">' . e((string) Format::ez($f['erstzulassung'])) . '</td>'
                     . '<td class="zahl">' . e((string) Format::km($f['kilometer'] !== null ? (int) $f['kilometer'] : null)) . '</td>'
                     . '<td class="zahl">' . ($f['leistung_kw'] !== null ? (int) $f['leistung_kw'] . ' kW' : '') . '</td>'

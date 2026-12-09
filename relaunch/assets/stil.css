@@ -375,6 +375,11 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--indischrot);outline
 .fz-lb-vor{right:16px;top:50%;transform:translateY(-50%)}
 .feld-honig{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .bestand a.modell{text-decoration:none}
+.fz-zeile{display:flex;align-items:center;gap:1rem;min-width:15rem}
+.fz-thumb{flex:0 0 auto;display:block;width:96px;height:72px;object-fit:cover;background:var(--papier-warm)}
+.fz-thumb-leer{border:1px solid var(--linie)}
+.bestand td{vertical-align:middle}
+@media (max-width:599px){.fz-thumb{width:72px;height:54px}.fz-zeile{gap:.75rem}}
 .bestand tbody tr:has(a.modell){position:relative;cursor:pointer}
 .bestand a.modell::after{content:"";position:absolute;inset:0}
 .bestand a.modell:hover,.bestand a.modell:focus-visible{text-decoration:underline;text-decoration-color:var(--indischrot);text-underline-offset:.2em}
