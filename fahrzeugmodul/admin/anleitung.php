@@ -41,6 +41,7 @@ $hilfe = trim((string) (fm_config()['stoerung_an'] ?? ''));
   <h2>3. Fahrzeug verkauft</h2>
   <p>Beenden oder löschen Sie das Inserat bei mobile.de. Beim nächsten Abgleich nimmt die Website das Fahrzeug aus dem Bestand und von der Startseite.</p>
   <p>Die Seite des Fahrzeugs bleibt als Referenz erhalten und zeigt den Hinweis <b>„verkauft“</b>. Im Adminbereich steht es dann unter <b>Verkauft (Referenzseiten)</b>. Soll die Referenzseite verschwinden, klicken Sie dort auf <b>Ausblenden</b>.</p>
+  <p>Die drei zuletzt verkauften Fahrzeuge erscheinen auf der Fahrzeugübersicht im Abschnitt <b>„Zuletzt verkauft“</b> — ohne Preis, als Beleg dafür, welche Fahrzeuge bei Ihnen stehen. Soll ein Fahrzeug dort nicht auftauchen, klicken Sie in der Liste <b>Verkauft</b> auf <b>In „Zuletzt verkauft“</b>; der Knopf wechselt dann zu <b>Nicht in „Zuletzt verkauft“</b>.</p>
 </section>
 
 <section class="a-karte a-anleitung">

@@ -24,6 +24,7 @@ body.admin{background:var(--papier-warm);font-family:var(--grotesk);font-size:15
 .k-zweit{background:var(--papier);color:var(--indischrot);padding:.6rem 1.1rem}
 .k-klein{background:var(--papier);color:var(--tinte);border-color:var(--linie);padding:.4rem .8rem;font-size:.85rem}
 .k-symbol{background:var(--papier);color:var(--tinte);border-color:var(--linie);min-width:44px;font-size:1.1rem;padding:0}
+.k-klein.an{color:var(--indischrot);border-color:var(--indischrot)}
 .k-symbol.an{color:var(--indischrot);border-color:var(--indischrot)}
 .k-gefahr{color:var(--indischrot);border-color:var(--indischrot)}
 .k-haupt:hover,.k-zweit:hover,.k-klein:hover,.k-symbol:hover{filter:brightness(.95)}

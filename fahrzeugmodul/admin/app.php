@@ -54,7 +54,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 weiter('index.php#f' . $id);
             case 'schalter':
                 $feld = (string) $_POST['feld'];
-                if (!in_array($feld, ['hervorgehoben', 'ausgeblendet'], true)) {
+                if (!in_array($feld, ['hervorgehoben', 'ausgeblendet', 'als_referenz'], true)) {
                     throw new InvalidArgumentException('Unbekannter Schalter');
                 }
                 $f = Verwaltung::fahrzeug($id);
@@ -321,6 +321,9 @@ if (!Sitzung::angemeldet()) {
                   <?= knopf('verschieben', '↑', ['id' => $f['id'], 'richtung' => 'hoch'], 'k-symbol', 'Nach oben') ?>
                   <?= knopf('verschieben', '↓', ['id' => $f['id'], 'richtung' => 'runter'], 'k-symbol', 'Nach unten') ?>
                   <?= knopf('schalter', (int) $f['hervorgehoben'] ? '★' : '☆', ['id' => $f['id'], 'feld' => 'hervorgehoben'], 'k-symbol' . ((int) $f['hervorgehoben'] ? ' an' : ''), 'Auf der Startseite hervorheben') ?>
+                <?php endif; ?>
+                <?php if ($status === 'verkauft'): ?>
+                  <?= knopf('schalter', (int) $f['als_referenz'] ? 'In „Zuletzt verkauft“' : 'Nicht in „Zuletzt verkauft“', ['id' => $f['id'], 'feld' => 'als_referenz'], 'k-klein' . ((int) $f['als_referenz'] ? ' an' : ''), 'Im Abschnitt „Zuletzt verkauft“ der Fahrzeugübersicht zeigen oder nicht') ?>
                 <?php endif; ?>
                 <?= knopf('schalter', (int) $f['ausgeblendet'] ? 'Zeigen' : 'Ausblenden', ['id' => $f['id'], 'feld' => 'ausgeblendet'], 'k-klein') ?>
               </div>

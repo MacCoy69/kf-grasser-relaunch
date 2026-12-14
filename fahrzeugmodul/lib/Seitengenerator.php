@@ -21,7 +21,8 @@ final class Seitengenerator
         $aktiv = self::fahrzeuge("status = 'aktiv' AND ausgeblendet = 0");
         $alle = self::fahrzeuge('1 = 1');
 
-        self::schreibe($ordner . '/index.html', self::uebersicht($aktiv));
+        $verkauft = array_slice(self::fahrzeuge("status = 'verkauft' AND ausgeblendet = 0 AND als_referenz = 1", 'verkauft_am DESC, id DESC'), 0, 3);
+        self::schreibe($ordner . '/index.html', self::uebersicht($aktiv, $verkauft));
 
         $erwartet = ['index.html'];
         foreach ($alle as $f) {
@@ -48,9 +49,9 @@ final class Seitengenerator
     }
 
     /** @return array<int, array<string, mixed>> */
-    private static function fahrzeuge(string $wo): array
+    private static function fahrzeuge(string $wo, string $reihenfolge = 'hervorgehoben DESC, sortierung ASC, id DESC'): array
     {
-        $liste = fm_db()->query("SELECT * FROM fahrzeuge WHERE $wo ORDER BY hervorgehoben DESC, sortierung ASC, id DESC")->fetchAll();
+        $liste = fm_db()->query("SELECT * FROM fahrzeuge WHERE $wo ORDER BY $reihenfolge")->fetchAll();
         foreach ($liste as &$f) {
             $f['ausstattung'] = json_decode((string) $f['ausstattung'], true) ?: [];
             $f['verbrauch'] = json_decode((string) $f['verbrauch'], true) ?: [];
@@ -190,7 +191,7 @@ final class Seitengenerator
 
     // ---------- Übersicht ----------
 
-    private static function uebersicht(array $aktiv): string
+    private static function uebersicht(array $aktiv, array $verkauft = []): string
     {
         $basis = rtrim(fm_config()['basis_url'], '/');
         $marken = array_values(array_unique(array_filter(array_column($aktiv, 'marke'))));
@@ -241,7 +242,7 @@ final class Seitengenerator
       <ul class="fz-raster" id="fz-raster">' . $karten . '
       </ul>
       <p class="fz-keine" id="fz-keine" hidden>Kein Fahrzeug passt zu diesem Filter. <button type="button" class="knopf zweit" id="fz-zuruecksetzen">Filter zurücksetzen</button></p>
-      <p class="hinweis">Alle Preise sind Endpreise zuzüglich Überführung. Angaben zu Kraftstoffverbrauch und CO₂-Emissionen finden Sie auf der jeweiligen Fahrzeugseite.</p>
+      <p class="hinweis">Alle Preise sind Endpreise zuzüglich Überführung. Angaben zu Kraftstoffverbrauch und CO₂-Emissionen finden Sie auf der jeweiligen Fahrzeugseite.</p>' . self::zuletztVerkauft($verkauft) . '
     </div>
   </section>
 
@@ -260,7 +261,7 @@ final class Seitengenerator
 (function () {
   var form = document.getElementById("fz-filter");
   if (!form) return;
-  var karten = Array.prototype.slice.call(document.querySelectorAll(".fz-karte"));
+  var karten = Array.prototype.slice.call(document.querySelectorAll("#fz-raster .fz-karte"));
   var treffer = document.getElementById("fz-treffer");
   var keine = document.getElementById("fz-keine");
   function filtern() {
@@ -296,6 +297,39 @@ final class Seitengenerator
             'beschreibung' => 'Geprüfte Porsche und Sportwagen aus eigenem Bestand, gewartet in der eigenen Werkstatt. Grasser Cars in Roßtal bei Nürnberg.',
             'url' => $basis . '/fahrzeuge/',
         ], $inhalt, '<a class="ruf" href="../kontakt.html#anfrage">Termin anfragen</a>', (string) $schema);
+    }
+
+    /** Ruhiger Abschnitt mit den jüngsten Verkäufen: Vertrauensbeleg, ohne Preis. */
+    private static function zuletztVerkauft(array $verkauft): string
+    {
+        if ($verkauft === []) {
+            return '';
+        }
+        $karten = '';
+        foreach ($verkauft as $f) {
+            $bild = $f['bilder'][0] ?? null;
+            $daten = array_filter([Format::ez($f['erstzulassung']), Format::leistung($f['leistung_kw'] !== null ? (int) $f['leistung_kw'] : null)]);
+            $karten .= '
+        <li class="fz-karte fz-karte-verkauft">
+          <a href="' . e($f['slug']) . '.html">
+            <figure>' . ($bild ? self::bildTag($f, $bild, '(max-width:679px) 100vw, (max-width:999px) 50vw, 380px', $f['titel']) : self::platzhalter()) . '<span class="fz-marke-verkauft">Verkauft</span></figure>
+            <div class="fz-karte-text">
+              <h3>' . e($f['titel']) . '</h3>
+              <p class="fz-karte-daten">' . e(implode(' · ', $daten)) . '</p>
+            </div>
+          </a>
+        </li>';
+        }
+        return '
+      <div class="fz-verkauft-block">
+        <div class="kopfzeile">
+          <span class="eyebrow">Zuletzt verkauft</span>
+          <h2>Diese Fahrzeuge haben ein neues Zuhause gefunden</h2>
+          <p>Ein Blick auf die jüngsten Verkäufe zeigt, welche Fahrzeuge bei uns stehen. Sie suchen etwas Vergleichbares? Sprechen Sie uns an.</p>
+        </div>
+        <ul class="fz-raster">' . $karten . '
+        </ul>
+      </div>';
     }
 
     // ---------- Detailseite ----------

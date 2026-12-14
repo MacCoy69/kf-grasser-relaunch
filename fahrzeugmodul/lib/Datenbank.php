@@ -84,6 +84,10 @@ final class Datenbank
             "CREATE INDEX idx_fahrzeuge_status ON fahrzeuge(status, ausgeblendet, sortierung)",
             "CREATE INDEX idx_bilder_fahrzeug ON bilder(fahrzeug_id, position)",
         ],
+        2 => [
+            // Verkaufte Fahrzeuge im Abschnitt „Zuletzt verkauft“ zeigen (1) oder nicht (0).
+            "ALTER TABLE fahrzeuge ADD COLUMN als_referenz INTEGER NOT NULL DEFAULT 1",
+        ],
     ];
 
     public static function migriere(PDO $pdo): void

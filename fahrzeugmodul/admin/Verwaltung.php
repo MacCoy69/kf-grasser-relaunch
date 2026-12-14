@@ -45,7 +45,7 @@ final class Verwaltung
 
     public static function setze(int $id, string $feld, mixed $wert): void
     {
-        $erlaubt = ['hervorgehoben', 'ausgeblendet', 'titelbild_id', 'eigener_titel', 'eigener_text', 'status'];
+        $erlaubt = ['hervorgehoben', 'ausgeblendet', 'als_referenz', 'titelbild_id', 'eigener_titel', 'eigener_text', 'status'];
         if (!in_array($feld, $erlaubt, true)) {
             throw new InvalidArgumentException('Feld nicht erlaubt');
         }
