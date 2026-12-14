@@ -17,6 +17,10 @@ final class Format
         $marke = trim((string) $f['marke']);
         $modell = trim((string) $f['modell']);
         $beschreibung = self::bereinige((string) $f['modellbeschreibung']);
+        // mobile.de liefert oft "991 911 Carrera S": Generation vorne doppelt.
+        if ($modell !== '' && preg_match('/^' . preg_quote($modell, '/') . '\s+911\b/u', $beschreibung)) {
+            $beschreibung = trim(substr($beschreibung, strlen($modell)));
+        }
 
         // Porsche 996 + "911 Carrera 2 Coupé" -> "Porsche 911 Carrera 2 Coupé (996)"
         if (strcasecmp($marke, 'Porsche') === 0 && in_array($modell, self::ELFER_GENERATIONEN, true)

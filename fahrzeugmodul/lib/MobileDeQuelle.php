@@ -85,7 +85,6 @@ final class MobileDeQuelle implements Quelle
         $antwort = curl_exec($ch);
         $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
         $fehler = curl_error($ch);
-        curl_close($ch);
         if ($antwort === false || $status >= 400) {
             throw new RuntimeException("Abruf fehlgeschlagen ($status) $url $fehler");
         }

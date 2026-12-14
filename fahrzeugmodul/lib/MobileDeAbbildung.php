@@ -19,20 +19,56 @@ final class MobileDeAbbildung
     ];
     private const ZUSTAND = ['NEW' => 'Neufahrzeug', 'USED' => 'Gebrauchtfahrzeug'];
 
-    // Ausstattungsmerkmale, die als true/false kommen. Erweiterbar.
+    private const FARBEN = [
+        'BLACK' => 'Schwarz', 'WHITE' => 'Weiß', 'SILVER' => 'Silber', 'GREY' => 'Grau', 'BLUE' => 'Blau',
+        'RED' => 'Rot', 'GREEN' => 'Grün', 'YELLOW' => 'Gelb', 'ORANGE' => 'Orange', 'BROWN' => 'Braun',
+        'BEIGE' => 'Beige', 'GOLD' => 'Gold', 'PURPLE' => 'Violett', 'BRONZE' => 'Bronze',
+    ];
+    private const INNEN = [
+        'LEATHER' => 'Vollleder', 'PARTIAL_LEATHER' => 'Teilleder', 'FABRIC' => 'Stoff',
+        'VELOUR' => 'Velours', 'ALCANTARA' => 'Alcantara', 'OTHER' => 'Sonstige',
+    ];
+    private const TUEREN = ['TWO_OR_THREE' => '2/3', 'FOUR_OR_FIVE' => '4/5', 'SIX_OR_SEVEN' => '6/7'];
+    private const KATEGORIE = [
+        'Cabrio' => 'Cabrio/Roadster', 'SportsCar' => 'Sportwagen/Coupé', 'Limousine' => 'Limousine',
+        'EstateCar' => 'Kombi', 'OffRoad' => 'SUV/Geländewagen', 'SmallCar' => 'Kleinwagen', 'Van' => 'Van/Minibus',
+    ];
+    private const PLAKETTE = [
+        'EMISSIONSSTICKER_GREEN' => '4 (Grün)', 'EMISSIONSSTICKER_YELLOW' => '3 (Gelb)',
+        'EMISSIONSSTICKER_RED' => '2 (Rot)', 'EMISSIONSSTICKER_NONE' => 'keine',
+    ];
+
+    // Ausstattung, die als true kommt. Bewusst nur, was für Käufer eines
+    // Sportwagens zählt (ABS, Zentralverriegelung usw. sind selbstverständlich).
     private const AUSSTATTUNG = [
-        'navigationSystem' => 'Navigationssystem', 'sunroof' => 'Schiebedach',
-        'headUpDisplay' => 'Head-up-Display', 'electricHeatedSeats' => 'Sitzheizung',
-        'electricAdjustableSeats' => 'Elektrisch verstellbare Sitze', 'cruiseControl' => 'Tempomat',
-        'parkingSensors' => 'Einparkhilfe', 'rearCamera' => 'Rückfahrkamera',
-        'alloyWheels' => 'Leichtmetallfelgen', 'xenonHeadlights' => 'Xenonscheinwerfer',
-        'ledHeadlights' => 'LED-Scheinwerfer', 'bluetooth' => 'Bluetooth',
-        'carplay' => 'Apple CarPlay', 'androidAuto' => 'Android Auto',
-        'sportPackage' => 'Sportpaket', 'sportSeats' => 'Sportsitze',
+        'navigationSystem' => 'Navigationssystem', 'headUpDisplay' => 'Head-up-Display',
+        'electricHeatedSeats' => 'Sitzheizung', 'electricAdjustableSeats' => 'Elektrisch verstellbare Sitze',
+        'sportSeats' => 'Sportsitze', 'sportPackage' => 'Sportpaket', 'airSuspension' => 'Luftfederung',
+        'dynamicChassisControl' => 'Adaptives Fahrwerk', 'panoramicGlassRoof' => 'Panorama-Dach',
+        'sunroof' => 'Schiebedach', 'soundSystem' => 'Soundsystem', 'carplay' => 'Apple CarPlay',
+        'androidAuto' => 'Android Auto', 'bluetooth' => 'Bluetooth', 'paddleShifters' => 'Schaltwippen',
+        'leatherSteeringWheel' => 'Lederlenkrad', 'multifunctionalWheel' => 'Multifunktionslenkrad',
+        'blindSpotMonitor' => 'Totwinkel-Assistent', 'trafficSignRecognition' => 'Verkehrszeichenerkennung',
+        'highBeamAssist' => 'Fernlichtassistent', 'automaticRainSensor' => 'Regensensor',
+        'ambientLighting' => 'Ambientebeleuchtung', 'alarmSystem' => 'Alarmanlage',
+        'tirePressureMonitoring' => 'Reifendruckkontrolle', 'electricTailgate' => 'Elektrische Heckklappe',
+        'alloyWheels' => 'Leichtmetallfelgen', 'metallic' => 'Metallic-Lackierung',
         'fullServiceHistory' => 'Scheckheftgepflegt', 'nonSmokerVehicle' => 'Nichtraucherfahrzeug',
-        'warranty' => 'Garantie', 'leatherSteeringWheel' => 'Lederlenkrad',
-        'climateControl' => 'Klimaautomatik', 'airConditioning' => 'Klimaanlage',
-        'soundSystem' => 'Soundsystem', 'keylessEntry' => 'Keyless Entry',
+        'warranty' => 'Garantie',
+    ];
+    private const AUSSTATTUNG_WERTE = [
+        'headlightType' => ['LED_HEADLIGHTS' => 'LED-Scheinwerfer', 'BI_XENON_HEADLIGHTS' => 'Bi-Xenon-Scheinwerfer',
+            'XENON_HEADLIGHTS' => 'Xenon-Scheinwerfer', 'LASER_HEADLIGHTS' => 'Laserscheinwerfer'],
+        'climatisation' => ['AUTOMATIC_CLIMATISATION' => 'Klimaautomatik', 'MANUAL_CLIMATISATION' => 'Klimaanlage',
+            'AUTOMATIC_CLIMATISATION_2_ZONES' => 'Klimaautomatik (2 Zonen)', 'AUTOMATIC_CLIMATISATION_3_ZONES' => 'Klimaautomatik (3 Zonen)',
+            'AUTOMATIC_CLIMATISATION_4_ZONES' => 'Klimaautomatik (4 Zonen)'],
+        'speedControl' => ['CRUISE_CONTROL' => 'Tempomat', 'ADAPTIVE_CRUISE_CONTROL' => 'Abstandstempomat'],
+        'driveType' => ['ALL_WHEEL' => 'Allradantrieb'],
+        'bendingLightsType' => ['BENDING_LIGHTS' => 'Kurvenlicht', 'ADAPTIVE_BENDING_LIGHTS' => 'Adaptives Kurvenlicht'],
+    ];
+    private const PARKEN = [
+        'FRONT_SENSORS' => 'Einparkhilfe vorn', 'REAR_SENSORS' => 'Einparkhilfe hinten',
+        'REAR_VIEW_CAM' => 'Rückfahrkamera', 'CAM_360_DEGREES' => '360°-Kamera', 'AUTOMATIC_PARKING' => 'Einparkassistent',
     ];
 
     /** @param array<string, mixed> $ad */
@@ -48,6 +84,30 @@ final class MobileDeAbbildung
         $mwst = self::zahl($preis['vatRate'] ?? null);
 
         $ausstattung = [];
+        // Highlights von mobile.de zuerst, kommagetrennte Einträge aufteilen.
+        foreach ((array) ($ad['highlights'] ?? []) as $merkmal) {
+            foreach (explode(',', (string) self::text($merkmal)) as $teil) {
+                if (trim($teil) !== '') {
+                    $ausstattung[] = trim($teil);
+                }
+            }
+        }
+        if (!empty($ad['newHuAu']) && $ad['newHuAu'] !== 'false') {
+            $ausstattung[] = 'HU/AU neu';
+        } elseif ($hu = self::monat(self::text($ad['generalInspection'] ?? null))) {
+            $ausstattung[] = 'HU bis ' . substr($hu, 5, 2) . '/' . substr($hu, 0, 4);
+        }
+        foreach (self::AUSSTATTUNG_WERTE as $feld => $werte) {
+            $schluessel = self::schluessel($ad[$feld] ?? null);
+            if ($schluessel !== '' && isset($werte[$schluessel])) {
+                $ausstattung[] = $werte[$schluessel];
+            }
+        }
+        foreach ((array) ($ad['parkingAssistants'] ?? []) as $p) {
+            if (isset(self::PARKEN[strtoupper((string) $p)])) {
+                $ausstattung[] = self::PARKEN[strtoupper((string) $p)];
+            }
+        }
         foreach (self::AUSSTATTUNG as $feld => $bezeichnung) {
             if (!empty($ad[$feld]) && $ad[$feld] !== 'false') {
                 $ausstattung[] = $bezeichnung;
@@ -59,22 +119,16 @@ final class MobileDeAbbildung
                 $ausstattung[] = $t;
             }
         }
-        foreach ((array) ($ad['highlights'] ?? []) as $merkmal) {
-            $t = self::text($merkmal);
-            if ($t) {
-                $ausstattung[] = $t;
-            }
-        }
 
         $verbrauch = array_filter([
-            'kombiniert' => self::zahl($ad['consumptions']['combined']['value'] ?? $ad['consumptionCombined'] ?? null),
+            'kombiniert' => self::zahl($ad['consumptions']['fuel']['combined'] ?? $ad['consumptions']['combined']['value'] ?? $ad['consumptionCombined'] ?? null),
             'innerorts' => self::zahl($ad['consumptionInner'] ?? null),
             'ausserorts' => self::zahl($ad['consumptionOuter'] ?? null),
-            'einheit' => self::text($ad['consumptionUnit'] ?? null),
-            'co2' => self::zahl($ad['co2'] ?? $ad['emissions']['combined']['value'] ?? null),
+            'einheit' => self::text($ad['consumptionUnit'] ?? null) ?? (isset($ad['consumptions']['fuel']) ? 'l/100 km' : null),
+            'co2' => self::zahl($ad['emissions']['combined']['co2'] ?? $ad['co2'] ?? $ad['emissions']['combined']['value'] ?? null),
             'co2_klasse' => self::text($ad['co2Class'] ?? $ad['energyEfficiencyClass'] ?? null),
-            'schadstoffklasse' => self::text($ad['emissionClass'] ?? null),
-            'plakette' => self::text($ad['emissionSticker'] ?? null),
+            'schadstoffklasse' => self::euro(self::text($ad['emissionClass'] ?? null)),
+            'plakette' => self::PLAKETTE[self::schluessel($ad['emissionSticker'] ?? null)] ?? self::text($ad['emissionSticker'] ?? null),
             'envkv_konform' => isset($ad['envkvCompliant']) ? (bool) $ad['envkvCompliant'] : null,
             'wltp' => $ad['wltpValues'] ?? null,
         ], fn($w) => $w !== null && $w !== '' && $w !== []);
@@ -86,24 +140,25 @@ final class MobileDeAbbildung
             'modell' => self::text($ad['model'] ?? '') ?? '',
             'modellbeschreibung' => trim(self::text($ad['modelDescription'] ?? '') ?? ''),
             'zustand' => self::ZUSTAND[self::schluessel($ad['condition'] ?? null)] ?? self::text($ad['condition'] ?? null),
-            'kategorie' => self::text($ad['category'] ?? null),
+            'kategorie' => self::KATEGORIE[self::text($ad['category'] ?? null) ?? ''] ?? self::text($ad['category'] ?? null),
             'erstzulassung' => self::monat(self::text($ad['firstRegistration'] ?? null)),
             'kilometer' => self::ganz($ad['mileage'] ?? null),
             'leistung_kw' => self::ganz($ad['power'] ?? null),
             'hubraum' => self::ganz($ad['cubicCapacity'] ?? null),
             'kraftstoff' => self::KRAFTSTOFF[self::schluessel($ad['fuel'] ?? null)] ?? self::text($ad['fuel'] ?? null),
             'getriebe' => self::GETRIEBE[self::schluessel($ad['gearbox'] ?? null)] ?? self::text($ad['gearbox'] ?? null),
-            'farbe' => self::text($ad['exteriorColor'] ?? null),
-            'herstellerfarbe' => self::text($ad['manufacturerColorName'] ?? null),
+            'farbe' => self::FARBEN[self::schluessel($ad['exteriorColor'] ?? null)] ?? self::text($ad['exteriorColor'] ?? null),
+            'herstellerfarbe' => self::wortgross(self::text($ad['manufacturerColorName'] ?? null)),
             'innenausstattung' => trim(implode(', ', array_filter([
-                self::text($ad['interiorType'] ?? null), self::text($ad['interiorColor'] ?? null),
+                self::INNEN[self::schluessel($ad['interiorType'] ?? null)] ?? self::text($ad['interiorType'] ?? null),
+                self::FARBEN[self::schluessel($ad['interiorColor'] ?? null)] ?? self::text($ad['interiorColor'] ?? null),
             ]))) ?: null,
-            'tueren' => self::text($ad['doors'] ?? null),
-            'sitze' => self::ganz($ad['numSeats'] ?? null),
+            'tueren' => self::TUEREN[self::schluessel($ad['doors'] ?? null)] ?? self::text($ad['doors'] ?? null),
+            'sitze' => self::ganz($ad['seats'] ?? $ad['numSeats'] ?? null),
             'vorbesitzer' => self::ganz($ad['numberOfPreviousOwners'] ?? null),
             'preis_brutto' => $brutto !== null ? (int) round($brutto) : null,
             'mwst_satz' => $mwst ?: null,
-            'beschreibung' => self::text($ad['plainTextDescription'] ?? $ad['description'] ?? null),
+            'beschreibung' => self::beschreibung($ad),
             'ausstattung' => array_values(array_unique($ausstattung)),
             'verbrauch' => $verbrauch,
             'quelle_geaendert' => self::text($ad['modificationDate'] ?? null),
@@ -123,8 +178,9 @@ final class MobileDeAbbildung
             // Neues Format: hash + sizes{xxxl,xxl,...}; altes Format: representation[{size,url}]
             $url = null;
             foreach (['xxxl', 'xxl', 'xl', 'l', 'm'] as $groesse) {
-                if (!empty($bild['sizes'][$groesse])) {
-                    $url = $bild['sizes'][$groesse];
+                $kandidat = $bild['sizes'][$groesse] ?? $bild[$groesse] ?? null;
+                if (is_string($kandidat) && $kandidat !== '') {
+                    $url = $kandidat;
                     break;
                 }
             }
@@ -143,9 +199,39 @@ final class MobileDeAbbildung
             if (str_starts_with($url, '//')) {
                 $url = 'https:' . $url;
             }
-            $ergebnis[] = ['schluessel' => (string) ($bild['hash'] ?? sha1($url)), 'url' => $url];
+            // Bild-ID aus der Adresse (…/images/36/<uuid>?rule=…) ist stabil und
+            // gleich zum Startbestand; sonst Hash von mobile.de.
+            $schluessel = preg_match('#/images/[0-9a-f]{2}/([0-9a-f\-]{36})#', $url, $m) ? $m[1] : (string) ($bild['hash'] ?? sha1($url));
+            $ergebnis[] = ['schluessel' => $schluessel, 'url' => $url];
         }
         return $ergebnis;
+    }
+
+    /** mobile.de-Markup: \\ = Zeilenumbruch, doppelt = Absatz, ** = fett. */
+    private static function beschreibung(array $ad): ?string
+    {
+        $roh = self::text($ad['description'] ?? null);
+        if ($roh === null || $roh === '') {
+            $roh = self::text($ad['plainTextDescription'] ?? null);
+            return $roh === '' ? null : $roh;
+        }
+        // In PHP-Literalen: '\\\\\\\\' = vier echte Backslashes (Absatz), '\\\\' = zwei (Umbruch).
+        $text = str_replace(['\\\\\\\\', '\\\\', '**'], ["\n\n", "\n", ''], $roh);
+        return trim(preg_replace("/\n{3,}/", "\n\n", $text));
+    }
+
+    private static function euro(?string $wert): ?string
+    {
+        return $wert === null ? null : (preg_replace('/^EURO\s?(\d)(.*)$/i', 'Euro $1$2', $wert) ?: $wert);
+    }
+
+    // 'INDISCHROT' -> 'Indischrot', 'GT SILBER METALLIC' -> 'GT Silber Metallic'
+    private static function wortgross(?string $wert): ?string
+    {
+        if ($wert === null || $wert === '' || $wert !== mb_strtoupper($wert)) {
+            return $wert;
+        }
+        return implode(' ', array_map(fn($w) => mb_strlen($w) <= 2 ? $w : mb_convert_case(mb_strtolower($w), MB_CASE_TITLE), explode(' ', $wert)));
     }
 
     private static function text(mixed $wert): ?string
@@ -159,12 +245,13 @@ final class MobileDeAbbildung
         return trim((string) $wert);
     }
 
-    private static function schluessel(mixed $wert): ?string
+    /** Code in Großbuchstaben, '' wenn nicht vorhanden (sicher als Array-Schlüssel). */
+    private static function schluessel(mixed $wert): string
     {
         if (is_array($wert)) {
             $wert = $wert['key'] ?? $wert['value'] ?? null;
         }
-        return $wert === null ? null : strtoupper((string) $wert);
+        return $wert === null ? '' : strtoupper((string) $wert);
     }
 
     private static function zahl(mixed $wert): ?float
