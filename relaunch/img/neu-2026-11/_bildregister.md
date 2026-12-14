@@ -40,6 +40,7 @@ im Ausstellungsraum (Nr. 15–24). Eingebaut am 18.11.2026:
 | 16 | hoch | Fabian frontal in der Halle, Porsche auf Hebe- und Scherenbühne | `fabian-grasser-kfz-meister-rosstal-{534,1067}.webp` | **`/ueber-uns`, Inhaber** (20.11.2026) |
 | 6 | quer | Weite Werkstatthalle mit Tageslicht | `werkstatthalle-rosstal-weit-{800,1600}.webp` | **Breitbild `/ueber-uns`** (20.11.2026) |
 | 4 | hoch | Halle mit Tageslicht, schwarzer 911 auf Hebebühne, weißer 911 | `kfz-werkstatt-rosstal-porsche-halle-hoch-{534,1067}.webp` | **Auftakt `/karriere`** (20.11.2026) |
+| 10 | quer → hoch zugeschnitten | Rad eines schwarzen 911 auf der Hebebühne, Bühnensäule, weißer 911 dahinter | `porsche-911-rad-hebebuehne-{400,800}.webp` | **Einschub im Startseiten-Auftakt** statt Porsche-Wappen (14.12.2026) |
 
 Reserve für kommende Seiten: Nr. 2 (Hebebühne quer), Nr. 24 (Fabian quer),
 Nr. 19 (Fabian vor 996 Turbo im Ausstellungsraum), Nr. 21 und 23 (Varianten zu 22).
