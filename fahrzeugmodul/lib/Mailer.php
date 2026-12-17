@@ -8,7 +8,7 @@ final class Mailer
     public static function sende(string $an, string $betreff, string $text, ?string $antwortAn = null): bool
     {
         $c = fm_config();
-        $absender = $c['formular_absender'] ?? 'website@kfz-grasser.de';
+        $absender = $c['formular_absender'] ?? 'website@grassercars.de';
         $kopf = [
             'From: Grasser Website <' . $absender . '>',
             'MIME-Version: 1.0',

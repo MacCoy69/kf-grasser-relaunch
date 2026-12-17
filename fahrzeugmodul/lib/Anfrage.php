@@ -45,7 +45,7 @@ final class Anfrage
         }
 
         $betreff = 'Anfrage über die Website: ' . $anliegen . ($fahrzeug !== '' ? ' – ' . $fahrzeug : '');
-        $text = "Neue Anfrage über kfz-grasser.de\n\n"
+        $text = "Neue Anfrage über grassercars.de\n\n"
             . "Name: $name\nE-Mail: $email\n"
             . ($telefon !== '' ? "Telefon: $telefon\n" : '')
             . "Anliegen: $anliegen\n"

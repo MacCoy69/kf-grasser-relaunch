@@ -26,10 +26,10 @@ final class Ueberwachung
             return;
         }
         $letzte = fm_db()->query('SELECT beginn, meldung FROM abgleiche WHERE erfolgreich = 0 ORDER BY id DESC LIMIT 1')->fetch();
-        $text = "Der Fahrzeugabgleich von kfz-grasser.de ist $anzahl-mal in Folge fehlgeschlagen.\n\n"
+        $text = "Der Fahrzeugabgleich von grassercars.de ist $anzahl-mal in Folge fehlgeschlagen.\n\n"
             . "Letzter Versuch: {$letzte['beginn']}\nFehler: {$letzte['meldung']}\n\n"
             . "Die Website zeigt weiter den letzten erfolgreichen Stand.\n";
-        if (Mailer::sende($empfaenger, 'Störung Fahrzeugabgleich kfz-grasser.de', $text)) {
+        if (Mailer::sende($empfaenger, 'Störung Fahrzeugabgleich grassercars.de', $text)) {
             Datenbank::setzeEinstellung('stoerung_gemeldet', date('Y-m-d H:i:s'));
         }
     }

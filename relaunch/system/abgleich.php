@@ -2,7 +2,7 @@
 declare(strict_types=1);
 
 // Einstieg für den Cronjob bei All-Inkl. (ruft eine URL auf):
-// https://www.kfz-grasser.de/system/abgleich.php?schluessel=<cron_schluessel>
+// https://www.grassercars.de/system/abgleich.php?schluessel=<cron_schluessel>
 require __DIR__ . '/../../fahrzeugmodul/bootstrap.php';
 
 header('Content-Type: text/plain; charset=utf-8');

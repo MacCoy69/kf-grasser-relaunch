@@ -5,7 +5,7 @@ return [
     'webroot' => dirname(__DIR__) . '/relaunch',
 
     // Öffentliche Basis-URL ohne Schrägstrich am Ende (für Canonical, Schema, Sitemap)
-    'basis_url' => 'https://www.kfz-grasser.de',
+    'basis_url' => 'https://www.grassercars.de',
 
     // Datenquelle: 'beispiel' (Testdaten), 'startbestand' (aus der Händlerseite übernommen) oder 'mobilede'
     'quelle' => 'beispiel',
@@ -33,5 +33,5 @@ return [
 
     // Formulare
     'formular_an' => 'mail@kfz-grasser.de',
-    'formular_absender' => 'website@kfz-grasser.de',
+    'formular_absender' => 'website@grassercars.de',
 ];

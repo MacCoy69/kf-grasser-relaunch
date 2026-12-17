@@ -23,7 +23,7 @@ $hilfe = trim((string) (fm_config()['stoerung_an'] ?? ''));
 <section class="a-karte a-anleitung">
   <h2>1. Anmelden und abmelden</h2>
   <ol>
-    <li>Öffnen Sie <b>www.kfz-grasser.de/admin/</b> im Browser.</li>
+    <li>Öffnen Sie <b>www.grassercars.de/admin/</b> im Browser.</li>
     <li>Geben Sie Benutzername und Passwort ein und klicken Sie auf <b>Anmelden</b>.</li>
     <li>Zum Schluss oben rechts auf <b>Abmelden</b> klicken. Nach acht Stunden ohne Aktivität werden Sie automatisch abgemeldet.</li>
   </ol>
