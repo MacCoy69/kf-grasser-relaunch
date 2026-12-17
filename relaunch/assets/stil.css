@@ -171,7 +171,7 @@ section{scroll-margin-top:84px}
 .karte ul{list-style:none;margin:.2rem 0 0;padding:0;font-family:var(--grotesk);font-size:.86rem;color:var(--tinte)}
 .karte li{padding:.3rem 0;border-top:1px solid var(--linie)}
 .karte li:first-child{border-top:0}
-.preis{color:var(--indischrot);font-weight:600}
+.preis{color:var(--indischrot);font-weight:600;white-space:nowrap}
 
 /* Bildband */
 .bildband{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--linie)}
