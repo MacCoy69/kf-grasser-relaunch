@@ -33,6 +33,7 @@ final class Abgleich
     public static function lauf(string $ausloeser, ?Quelle $quelle = null): array
     {
         $db = fm_db(); // legt auch den Datenordner an
+        Missbrauchsschutz::raeumeAuf();
         $sperre = fopen(FM_DATEN . '/abgleich.lock', 'c');
         if (!$sperre) {
             return ['erfolgreich' => false, 'meldung' => 'Sperrdatei kann nicht angelegt werden.'];

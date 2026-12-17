@@ -5,7 +5,6 @@ declare(strict_types=1);
 // Spam-Schutz: verstecktes Feld (Honeypot) und Begrenzung je IP-Adresse.
 final class Anfrage
 {
-    private const MAX_PRO_STUNDE = 8;
     private const ANLIEGEN = ['Werkstatttermin', 'Porsche-Service', 'Oldtimer oder Youngtimer', 'Fahrzeug aus dem Bestand', 'Ankauf oder Inzahlungnahme', 'Bewerbung', 'Sonstiges'];
 
     /** @return array{ok:bool, meldung:string, felder?:array<int,string>} */
@@ -40,7 +39,7 @@ final class Anfrage
             return ['ok' => false, 'meldung' => 'Bitte füllen Sie die markierten Felder aus.', 'felder' => $fehlt];
         }
 
-        if (!self::imRahmen($ip)) {
+        if (!Missbrauchsschutz::anfrageErlaubt($ip)) {
             return ['ok' => false, 'meldung' => 'Zu viele Anfragen in kurzer Zeit. Bitte rufen Sie uns an: 09127 95023.'];
         }
 
@@ -65,20 +64,5 @@ final class Anfrage
     {
         // Keine Zeilenumbrüche in Einzeilern (verhindert Header-Injection).
         return trim(mb_substr(preg_replace('/[\r\n\t]+/', ' ', (string) $wert), 0, $max));
-    }
-
-    private static function imRahmen(string $ip): bool
-    {
-        $schluessel = 'anfragen_' . substr(hash('sha256', $ip . date('Y-m-d-H')), 0, 16);
-        $anzahl = (int) Datenbank::einstellung($schluessel, '0');
-        if ($anzahl >= self::MAX_PRO_STUNDE) {
-            return false;
-        }
-        Datenbank::setzeEinstellung($schluessel, (string) ($anzahl + 1));
-        // Alte Zähler gelegentlich aufräumen.
-        if (random_int(1, 50) === 1) {
-            fm_db()->exec("DELETE FROM einstellungen WHERE schluessel LIKE 'anfragen_%' AND rowid NOT IN (SELECT rowid FROM einstellungen WHERE schluessel LIKE 'anfragen_%' ORDER BY rowid DESC LIMIT 200)");
-        }
-        return true;
     }
 }

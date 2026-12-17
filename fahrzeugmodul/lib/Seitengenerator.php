@@ -113,6 +113,7 @@ final class Seitengenerator
 <link rel="stylesheet" href="../assets/stil.css">
 <script src="../assets/menue.js" defer></script>
 <script src="../assets/formular.js" defer></script>
+<script src="../assets/fahrzeuge.js" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="' . e($meta['url']) . '">
@@ -255,29 +256,7 @@ final class Seitengenerator
       </div>
       <div class="cta-reihe"><a class="knopf" href="../kontakt.html#anfrage">Suchauftrag oder Ankauf anfragen</a><a class="knopf zweit" href="tel:+49912795023">09127 95023</a></div>
     </div>
-  </section>
-
-<script>
-(function () {
-  var form = document.getElementById("fz-filter");
-  if (!form) return;
-  var karten = Array.prototype.slice.call(document.querySelectorAll("#fz-raster .fz-karte"));
-  var treffer = document.getElementById("fz-treffer");
-  var keine = document.getElementById("fz-keine");
-  function filtern() {
-    var m = form.marke.value, k = form.kraftstoff.value, j = +form.jahr.value || 0, p = +form.preis.value || 0, n = 0;
-    karten.forEach(function (c) {
-      var d = c.dataset;
-      var ok = (!m || d.marke === m) && (!k || d.kraftstoff === k) && (!j || +d.jahr >= j) && (!p || (+d.preis > 0 && +d.preis <= p));
-      c.hidden = !ok; if (ok) n++;
-    });
-    treffer.textContent = n + (n === 1 ? " Fahrzeug" : " Fahrzeuge");
-    keine.hidden = n > 0;
-  }
-  form.addEventListener("change", filtern);
-  document.getElementById("fz-zuruecksetzen").addEventListener("click", function () { form.reset(); filtern(); });
-})();
-</script>';
+  </section>';
 
         $schema = json_encode([
             '@context' => 'https://schema.org',
@@ -290,7 +269,7 @@ final class Seitengenerator
                     '@type' => 'ListItem', 'position' => $i + 1, 'url' => $basis . '/fahrzeuge/' . $f['slug'] . '.html', 'name' => $f['titel'],
                 ], array_keys($aktiv), $aktiv)],
             ],
-        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_PRETTY_PRINT);
 
         return self::seite([
             'titel' => 'Porsche und Sportwagen kaufen in Roßtal bei Nürnberg | Grasser',
@@ -458,23 +437,7 @@ final class Seitengenerator
   <button type="button" class="fz-lb-zu" aria-label="Schließen">×</button>
   <button type="button" class="fz-lb-zurueck" aria-label="Vorheriges Bild">‹</button>
   <button type="button" class="fz-lb-vor" aria-label="Nächstes Bild">›</button>
-</dialog>
-<script>
-(function () {
-  var links = Array.prototype.slice.call(document.querySelectorAll(".fz-bild"));
-  var box = document.getElementById("fz-lightbox");
-  if (!links.length || !box || !box.showModal) return;
-  var img = document.createElement("img"), i = 0;
-  box.insertBefore(img, box.firstChild);
-  function zeige(n) { i = (n + links.length) % links.length; var a = links[i], b = a.querySelector("img"); img.src = a.getAttribute("href"); img.alt = b ? b.alt : (a.getAttribute("data-alt") || ""); }
-  links.forEach(function (a, n) { a.addEventListener("click", function (e) { e.preventDefault(); zeige(n); box.showModal(); }); });
-  box.querySelector(".fz-lb-zu").addEventListener("click", function () { box.close(); });
-  box.querySelector(".fz-lb-vor").addEventListener("click", function () { zeige(i + 1); });
-  box.querySelector(".fz-lb-zurueck").addEventListener("click", function () { zeige(i - 1); });
-  box.addEventListener("keydown", function (e) { if (e.key === "ArrowRight") zeige(i + 1); if (e.key === "ArrowLeft") zeige(i - 1); });
-  box.addEventListener("click", function (e) { if (e.target === box) box.close(); });
-})();
-</script>';
+</dialog>';
 
         $bilderUrls = array_map(fn($b) => $basis . '/fahrzeuge/' . Bilder::pfad((int) $f['id'], $b['datei'], 1600), array_slice($f['bilder'], 0, 6));
         $auto = array_filter([
@@ -511,7 +474,7 @@ final class Seitengenerator
                 ]],
                 $auto,
             ],
-        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+        ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_PRETTY_PRINT);
 
         $kurz = implode(', ', array_filter([Format::ez($f['erstzulassung']) ? 'EZ ' . Format::ez($f['erstzulassung']) : null, Format::km($f['kilometer'] !== null ? (int) $f['kilometer'] : null), Format::leistung($f['leistung_kw'] !== null ? (int) $f['leistung_kw'] : null)]));
         return self::seite([

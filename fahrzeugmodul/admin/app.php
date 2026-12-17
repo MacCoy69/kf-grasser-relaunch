@@ -116,8 +116,8 @@ function knopf(string $aktion, string $text, array $felder = [], string $klasse 
     foreach ($felder as $k => $v) {
         $versteckt .= '<input type="hidden" name="' . e($k) . '" value="' . e((string) $v) . '">';
     }
-    $onsubmit = $bestaetigen !== '' ? ' onsubmit="return confirm(\'' . e($bestaetigen) . '\')"' : '';
-    return '<form method="post" class="k-form"' . $onsubmit . '>' . $csrf . '<input type="hidden" name="aktion" value="' . e($aktion) . '">' . $versteckt
+    $rueckfrage = $bestaetigen !== '' ? ' data-bestaetigen="' . e($bestaetigen) . '"' : '';
+    return '<form method="post" class="k-form"' . $rueckfrage . '>' . $csrf . '<input type="hidden" name="aktion" value="' . e($aktion) . '">' . $versteckt
         . '<button class="' . e($klasse) . '" type="submit"' . ($titel ? ' title="' . e($titel) . '" aria-label="' . e($titel) . '"' : '') . '>' . $text . '</button></form>';
 }
 
@@ -345,6 +345,7 @@ $inhalt = (string) ob_get_clean();
 <title><?= e($titel) ?> · Grasser Admin</title>
 <link rel="stylesheet" href="../assets/stil.css">
 <link rel="stylesheet" href="admin.css">
+<script src="admin.js" defer></script>
 </head>
 <body class="admin">
 <header class="a-kopf">

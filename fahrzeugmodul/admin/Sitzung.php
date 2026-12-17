@@ -4,12 +4,11 @@ declare(strict_types=1);
 // Anmeldung, Sitzung und CSRF-Schutz für den Adminbereich.
 final class Sitzung
 {
-    private const MAX_FEHLVERSUCHE = 5;
-    private const SPERRE_SEKUNDEN = 900;
-
     public static function starte(): void
     {
         $https = (($_SERVER['HTTPS'] ?? '') !== '' && $_SERVER['HTTPS'] !== 'off');
+        ini_set('session.use_strict_mode', '1');
+        ini_set('session.use_only_cookies', '1');
         session_name('grasser_admin');
         session_set_cookie_params([
             'lifetime' => 0,
@@ -51,32 +50,25 @@ final class Sitzung
     /** @return string|null Fehlermeldung oder null bei Erfolg */
     public static function anmelden(string $benutzer, string $passwort): ?string
     {
-        $ip = $_SERVER['REMOTE_ADDR'] ?? 'unbekannt';
-        $sperren = json_decode((string) Datenbank::einstellung('login_sperren', '{}'), true) ?: [];
-        $eintrag = $sperren[$ip] ?? ['n' => 0, 'bis' => 0];
-        if ($eintrag['bis'] > time()) {
-            return 'Zu viele Fehlversuche. Bitte in ' . (int) ceil(($eintrag['bis'] - time()) / 60) . ' Minuten erneut versuchen.';
+        $ip = (string) ($_SERVER['REMOTE_ADDR'] ?? 'unbekannt');
+        $gesperrt = Missbrauchsschutz::anmeldungGesperrt($ip);
+        if ($gesperrt > 0) {
+            return 'Zu viele Fehlversuche. Bitte in ' . (int) ceil($gesperrt / 60) . ' Minuten erneut versuchen.';
         }
 
         $admin = fm_config()['admin'] ?? [];
         $hash = (string) ($admin['passwort_hash'] ?? '');
-        $ok = $hash !== ''
-            && hash_equals((string) ($admin['benutzer'] ?? ''), $benutzer)
-            && password_verify($passwort, $hash);
+        // Passwort immer prüfen, damit die Antwortzeit den Benutzernamen nicht verrät.
+        $passwortOk = password_verify($passwort, $hash !== '' ? $hash : password_hash('-', PASSWORD_DEFAULT));
+        $ok = $hash !== '' && hash_equals((string) ($admin['benutzer'] ?? ''), $benutzer) && $passwortOk;
 
         if (!$ok) {
             usleep(600000);
-            $eintrag['n']++;
-            if ($eintrag['n'] >= self::MAX_FEHLVERSUCHE) {
-                $eintrag = ['n' => 0, 'bis' => time() + self::SPERRE_SEKUNDEN];
-            }
-            $sperren[$ip] = $eintrag;
-            Datenbank::setzeEinstellung('login_sperren', json_encode($sperren));
+            Missbrauchsschutz::fehlanmeldung($ip);
             return 'Benutzername oder Passwort falsch.';
         }
 
-        unset($sperren[$ip]);
-        Datenbank::setzeEinstellung('login_sperren', json_encode($sperren));
+        Missbrauchsschutz::anmeldungErfolgreich($ip);
         session_regenerate_id(true);
         $_SESSION['angemeldet'] = true;
         $_SESSION['csrf'] = bin2hex(random_bytes(32));
