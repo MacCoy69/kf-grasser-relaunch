@@ -390,7 +390,3 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--indischrot);outline
 .bestand a.modell::after{content:"";position:absolute;inset:0}
 .bestand a.modell:hover,.bestand a.modell:focus-visible{text-decoration:underline;text-decoration-color:var(--indischrot);text-underline-offset:.2em}
 @media (prefers-reduced-motion:reduce){.fz-karte img,.fz-bild img{transition:none}}
-
-/* Einzelne Kachel ueber die volle Breite, z. B. eine Stellenanzeige */
-.leistungen.einzeln{grid-template-columns:1fr}
-.leistungen.einzeln .karte p{max-width:62ch}

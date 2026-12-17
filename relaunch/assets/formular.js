@@ -31,7 +31,7 @@
     var text = "Name: " + wert("name") + "\nE-Mail: " + wert("email") + "\n" +
       (wert("telefon") ? "Telefon: " + wert("telefon") + "\n" : "") +
       (wert("fahrzeug") ? "Fahrzeug: " + wert("fahrzeug") + "\n" : "") + "\n" + wert("nachricht") + "\n";
-    window.location.href = "mailto:mail@kfz-grasser.de?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(text);
+    window.location.href = "mailto:mail@grassercars.de?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(text);
   }
 
   document.querySelectorAll("form[data-formular]").forEach(function (form) {
