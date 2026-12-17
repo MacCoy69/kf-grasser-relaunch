@@ -50,7 +50,7 @@ final class Anfrage
             . "Anliegen: $anliegen\n"
             . ($fahrzeug !== '' ? "Fahrzeug: $fahrzeug\n" : '')
             . "\nNachricht:\n$nachricht\n\n"
-            . "---\nGesendet am " . date('d.m.Y \u\m H:i') . " Uhr. Einwilligung zur Datenverarbeitung erteilt.\n"
+            . "---\nGesendet am " . date('d.m.Y \u\m H:i') . " Uhr. Datenschutzerklärung zur Kenntnis genommen.\n"
             . "Antworten Sie direkt auf diese E-Mail, um der anfragenden Person zu schreiben.\n";
 
         $an = (string) (fm_config()['formular_an'] ?? 'mail@grassercars.de');

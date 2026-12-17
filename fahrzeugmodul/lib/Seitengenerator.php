@@ -519,7 +519,7 @@ final class Seitengenerator
             <div class="feld"><label for="f-tel">Telefon <span class="optional">optional</span></label><input id="f-tel" name="telefon" type="tel" autocomplete="tel"></div>
           </div>
           <div class="feld"><label for="f-nachricht">Nachricht</label><textarea id="f-nachricht" name="nachricht" rows="5" required>Ich interessiere mich für den ' . e($f['titel']) . '. Bitte melden Sie sich bei mir.</textarea></div>
-          <div class="feld feld-check"><input id="f-ds" name="datenschutz" type="checkbox" required><label for="f-ds">Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden. Details in der <a href="../datenschutz.html">Datenschutzerklärung</a>.</label></div>
+          <div class="feld feld-check"><input id="f-ds" name="datenschutz" type="checkbox" required><label for="f-ds">Ich habe die <a href="../datenschutz.html">Datenschutzerklärung</a> zur Kenntnis genommen. Meine Angaben werden zur Bearbeitung der Anfrage verwendet.</label></div>
           <button class="knopf" type="submit">Anfrage senden</button>
         </form>
       </div>
