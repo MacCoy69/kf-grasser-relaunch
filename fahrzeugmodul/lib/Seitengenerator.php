@@ -542,6 +542,7 @@ final class Seitengenerator
             <li><span>Mobil</span><a class="zahl" href="tel:+491711254528">0171 1254528</a></li>
             <li><span>E-Mail</span><a href="mailto:mail@grassercars.de">mail@grassercars.de</a></li>
           </ul>
+          <p class="umkreis">Beim Kauf als Verbraucher gilt die gesetzliche Gewährleistung. <a href="../gewaehrleistung.html">Ihre Rechte im Überblick</a></p>
         </div>
         <form class="formular" method="post" action="../anfrage.php" data-formular>
           <h2 class="formular-titel">Fahrzeuganfrage</h2>

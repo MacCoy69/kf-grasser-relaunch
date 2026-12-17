@@ -256,6 +256,8 @@ section{scroll-margin-top:84px}
 .rechtstext ul{padding-left:1.2rem}
 .rechtstext li{margin-bottom:.35rem}
 .rechtstext a{color:var(--tinte);text-decoration-color:var(--indischrot);text-underline-offset:.2em}
+.eu-mitteilung{display:block;max-width:640px;margin:1.6rem 0 0;background:#fff;border:1px solid var(--linie)}
+.eu-mitteilung img{display:block;width:100%;height:auto}
 .rechtstext .stand{font-family:var(--grotesk);font-size:.85rem;color:var(--tinte-matt);margin-top:2.4rem}
 
 /* Formular */
