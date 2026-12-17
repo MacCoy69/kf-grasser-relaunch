@@ -1,0 +1,77 @@
+# grassercars.de bei All-Inkl. (Apache 2.4). Wird als .htaccess in den Webordner geladen.
+# Quelle im Projekt: server/htaccess, Upload mit server/hochladen.sh
+
+# --- VORSCHAU START: zum Livegang diesen Block entfernen ---------------------
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+# Passwort nur ueber HTTPS abfragen (HTTP wird unten umgeleitet). Ohne Passwort:
+# Zertifikatspruefung, Cronjob (eigener Schluessel), Pruefungen vom Server selbst.
+<If "%{HTTPS} == 'on' && ! ( %{REQUEST_URI} =~ m#^/(\.well-known/|system/abgleich\.php$)# )">
+  AuthType Basic
+  AuthName "Vorschau"
+  AuthUserFile /www/htdocs/w022a15a/fahrzeugmodul/daten/vorschau.htpasswd
+  <RequireAny>
+    Require valid-user
+    Require local
+  </RequireAny>
+</If>
+# --- VORSCHAU ENDE ------------------------------------------------------------
+
+Options -Indexes -MultiViews
+DirectoryIndex index.html index.php
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+
+<FilesMatch "(^\.|\.(md|sqlite|sql|log|sh|txt~|bak)$)">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Zertifikatspruefung von Let's Encrypt nie umleiten
+RewriteRule ^\.well-known/ - [L]
+
+# Eine Adresse: https://www.grassercars.de
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !=www.grassercars.de [NC]
+RewriteRule ^(.*)$ https://www.grassercars.de/$1 [R=301,L,NE]
+
+# Alte Jimdo-Adressen (kfz-grasser.de)
+RewriteRule ^about/?$ /impressum.html [R=301,L]
+RewriteRule ^j/legal-guarantee/?$ /gewaehrleistung.html [R=301,L]
+RewriteRule ^sitemap/?$ / [R=301,L]
+RewriteRule ^menü/(kontakt|öffnungszeiten)/?$ /kontakt.html [R=301,L]
+RewriteRule ^menü/grasser-s-sportwagenservice/?$ /sportwagenservice.html [R=301,L]
+RewriteRule ^menü/leistungen-im-überblick/?$ /werkstattleistungen.html [R=301,L]
+RewriteRule ^menü(/.*)?$ / [R=301,L]
+
+# Adressen ohne Endung auf die Seite mit .html
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([a-z0-9/-]+)/?$ /$1.html [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 hour"
+  ExpiresByType text/javascript "access plus 1 hour"
+  ExpiresByType application/javascript "access plus 1 hour"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/xml text/xml image/svg+xml
+</IfModule>
