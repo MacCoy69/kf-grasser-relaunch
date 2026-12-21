@@ -1,22 +1,6 @@
 # grassercars.de bei All-Inkl. (Apache 2.4). Wird als .htaccess in den Webordner geladen.
 # Quelle im Projekt: server/htaccess, Upload mit server/hochladen.sh
 
-# --- VORSCHAU START: zum Livegang diesen Block entfernen ---------------------
-<IfModule mod_headers.c>
-  Header always set X-Robots-Tag "noindex, nofollow"
-</IfModule>
-# Passwort nur ueber HTTPS abfragen (HTTP wird unten umgeleitet). Ohne Passwort:
-# Zertifikatspruefung, Cronjob (eigener Schluessel), Pruefungen vom Server selbst.
-<If "%{HTTPS} == 'on' && ! ( %{REQUEST_URI} =~ m#^/(\.well-known/|system/abgleich\.php$)# )">
-  AuthType Basic
-  AuthName "Vorschau"
-  AuthUserFile /www/htdocs/w022a15a/fahrzeugmodul/daten/vorschau.htpasswd
-  <RequireAny>
-    Require valid-user
-    Require local
-  </RequireAny>
-</If>
-# --- VORSCHAU ENDE ------------------------------------------------------------
 
 Options -Indexes -MultiViews
 DirectoryIndex index.html index.php
@@ -54,8 +38,7 @@ RewriteRule ^([a-z0-9/-]+)/?$ /$1.html [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
-  # Zum Livegang auf 31536000 (ein Jahr) erhoehen
-  Header always set Strict-Transport-Security "max-age=86400"
+  Header always set Strict-Transport-Security "max-age=31536000"
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"

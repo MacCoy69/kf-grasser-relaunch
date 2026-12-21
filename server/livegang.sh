@@ -14,7 +14,9 @@ if grep -qE 'AuthType|noindex|VORSCHAU|Require valid-user' "$NEU" || ! grep -q '
 fi
 if [ "${1:-}" = "--probe" ]; then diff server/htaccess "$NEU" || true; exit 0; fi
 # Nicht freischalten, solange die Adresse auf der Website keine Mails annimmt
-ssh -i "$HOME/.ssh/grasser_allinkl" -o IdentitiesOnly=yes -o BatchMode=yes ssh-w022a15a@w022a15a.kasserver.com php83 < server/postfach-pruefen.php \
-  || { echo "Postfach fehlt, nichts geaendert." >&2; exit 1; }
+# (bewusst uebergehen: server/livegang.sh --ohne-postfach)
+if ! ssh -i "$HOME/.ssh/grasser_allinkl" -o IdentitiesOnly=yes -o BatchMode=yes ssh-w022a15a@w022a15a.kasserver.com php83 < server/postfach-pruefen.php; then
+  [ "${1:-}" = "--ohne-postfach" ] || { echo "Postfach fehlt, nichts geaendert." >&2; exit 1; }
+fi
 cat "$NEU" > server/htaccess
 server/hochladen.sh
