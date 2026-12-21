@@ -102,7 +102,7 @@ $hilfe = trim((string) (fm_config()['stoerung_an'] ?? ''));
 
 <section class="a-karte a-anleitung">
   <h2>10. Anfragen von der Website</h2>
-  <p>Anfragen aus dem Kontaktformular und von den Fahrzeugseiten kommen als E-Mail an <b>mail@grassercars.de</b>. Bei Fahrzeuganfragen steht das Fahrzeug im Betreff. Antworten Sie einfach direkt auf die E-Mail — sie geht an die Person, die angefragt hat.</p>
+  <p>Anfragen aus dem Kontaktformular und von den Fahrzeugseiten kommen als E-Mail an <b>mail@kfz-grasser.de</b>. Bei Fahrzeuganfragen steht das Fahrzeug im Betreff. Antworten Sie einfach direkt auf die E-Mail — sie geht an die Person, die angefragt hat.</p>
 </section>
 
 <section class="a-karte a-anleitung">
