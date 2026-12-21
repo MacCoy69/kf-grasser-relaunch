@@ -32,6 +32,6 @@ return [
     'stoerung_ab_fehlversuchen' => 3,
 
     // Formulare
-    'formular_an' => 'mail@grassercars.de',
+    'formular_an' => 'info@grassercars.de',
     'formular_absender' => 'website@grassercars.de',
 ];
