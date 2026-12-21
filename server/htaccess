@@ -26,7 +26,7 @@ RewriteRule ^(.*)$ https://www.grassercars.de/$1 [R=301,L,NE]
 RewriteRule ^about/?$ /impressum.html [R=301,L]
 RewriteRule ^j/legal-guarantee/?$ /gewaehrleistung.html [R=301,L]
 RewriteRule ^sitemap/?$ / [R=301,L]
-RewriteRule ^menü/(kontakt|öffnungszeiten)/?$ /kontakt.html [R=301,L]
+RewriteRule ^(menü/)?(kontakt|öffnungszeiten)/?$ /kontakt.html [R=301,L]
 RewriteRule ^menü/grasser-s-sportwagenservice/?$ /sportwagenservice.html [R=301,L]
 RewriteRule ^menü/leistungen-im-überblick/?$ /werkstattleistungen.html [R=301,L]
 RewriteRule ^menü(/.*)?$ / [R=301,L]
@@ -34,7 +34,7 @@ RewriteRule ^menü(/.*)?$ / [R=301,L]
 # Adressen ohne Endung auf die Seite mit .html
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}.html -f
-RewriteRule ^([a-z0-9/-]+)/?$ /$1.html [R=301,L]
+RewriteRule ^([a-z0-9/-]*[a-z0-9-])/?$ /$1.html [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
