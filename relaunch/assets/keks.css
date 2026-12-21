@@ -1,0 +1,19 @@
+/* Augenzwinkernder Cookie-Hinweis auf der Startseite: Bremsscheibe als Keks. */
+.keks{position:fixed;z-index:20;right:max(20px,env(safe-area-inset-right,0px));bottom:max(20px,env(safe-area-inset-bottom,0px));width:min(430px,calc(100vw - 40px));display:grid;grid-template-columns:84px minmax(0,1fr);gap:0 1.1rem;padding:1.25rem 1.35rem 1.3rem;background:var(--papier);border:1px solid var(--linie);border-top:3px solid var(--indischrot);box-shadow:0 18px 50px rgba(18,16,15,.16);opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.keks.da{opacity:1;transform:none}
+.keks svg{width:84px;height:84px;overflow:visible}
+.keks .scheibe{transform-origin:50px 50px;transform:rotate(-200deg);transition:transform 1.9s cubic-bezier(.15,.7,.15,1)}
+.keks.da .scheibe{transform:none}
+.keks.weiter .scheibe{transform:rotate(300deg)}
+.keks h2{font-size:1.16rem;line-height:1.25;margin:.3rem 0 .45rem;text-wrap:balance}
+.keks p{font-size:.95rem;line-height:1.5;color:var(--tinte-matt);margin:0}
+.keks p a{color:var(--tinte)}
+.keks-knoepfe{display:flex;gap:.6rem;margin-top:1rem}
+.keks-knoepfe .knopf{min-height:44px;padding:.55rem 1.2rem;cursor:pointer}
+@media (max-width:479px){
+  .keks{right:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));width:calc(100vw - 24px);grid-template-columns:58px minmax(0,1fr);gap:0 .9rem;padding:1rem 1.05rem 1.05rem}
+  .keks svg{width:58px;height:58px}
+  .keks h2{font-size:1.06rem}
+  .keks p{font-size:.9rem}
+}
+@media print{.keks{display:none}}
