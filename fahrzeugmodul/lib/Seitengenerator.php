@@ -123,6 +123,9 @@ final class Seitengenerator
 <meta property="og:image" content="' . e($bild) . '">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#12100F">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 </head>
 <body>
 
