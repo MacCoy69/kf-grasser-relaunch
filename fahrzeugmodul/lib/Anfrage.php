@@ -53,9 +53,9 @@ final class Anfrage
             . "---\nGesendet am " . date('d.m.Y \u\m H:i') . " Uhr. Datenschutzerklärung zur Kenntnis genommen.\n"
             . "Antworten Sie direkt auf diese E-Mail, um der anfragenden Person zu schreiben.\n";
 
-        $an = (string) (fm_config()['formular_an'] ?? 'info@grassercars.de');
+        $an = (string) (fm_config()['formular_an'] ?? 'mail@grassercars.de');
         if (!Mailer::sende($an, mb_substr($betreff, 0, 180), $text, $email)) {
-            return ['ok' => false, 'meldung' => 'Die Nachricht konnte gerade nicht gesendet werden. Bitte schreiben Sie an info@grassercars.de oder rufen Sie an: 09127 95023.'];
+            return ['ok' => false, 'meldung' => 'Die Nachricht konnte gerade nicht gesendet werden. Bitte schreiben Sie an mail@grassercars.de oder rufen Sie an: 09127 95023.'];
         }
         return ['ok' => true, 'meldung' => 'Vielen Dank, Ihre Anfrage ist bei uns angekommen. Wir melden uns persönlich bei Ihnen.'];
     }
